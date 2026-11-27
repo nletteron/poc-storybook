@@ -1,0 +1,9 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "Standard" %}
+<button data-demo class="btn btn-secondary" data-ft-collapse="details"><span class="btn-content">Détails</span></button><div id="details"><p>Votre conseiller vous accompagne.</p></div>
+{% elif example == "TexteAlternatif" %}
+<button data-demo class="btn btn-secondary" data-ft-collapse="details" data-ft-collapse-alternative-txt="Masquer"><span class="btn-content">Afficher</span></button><div id="details"><p>Liste des pièces à fournir.</p></div>
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}

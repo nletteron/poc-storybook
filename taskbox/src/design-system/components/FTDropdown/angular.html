@@ -1,0 +1,8 @@
+@switch (config.example) {
+  @case ("Standard") {
+    <ft-dropdown data-demo [attr.label]="values['label']" [attr.btnclass]="values['btnclass']"><a class="dropdown-item" href="#profil">Mon profil</a><a class="dropdown-item" href="#dossier">Mon dossier</a></ft-dropdown>
+  }
+  @case ("Primaire") {
+    <ft-dropdown data-demo [attr.label]="values['label']" [attr.btnclass]="values['btnclass']"><button class="dropdown-item">Télécharger</button><button class="dropdown-item">Imprimer</button></ft-dropdown>
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "module": "FTBreadcrumb",
+  "variants": [
+    {
+      "name": "Standard",
+      "html": "<ft-breadcrumb data-demo></ft-breadcrumb>",
+      "attributes": {
+        "links": [
+          {
+            "label": "Accueil",
+            "href": "#accueil"
+          },
+          {
+            "label": "Mes démarches",
+            "href": "#demarches"
+          },
+          {
+            "label": "Mon dossier"
+          }
+        ]
+      }
+    },
+    {
+      "name": "CheminLong",
+      "html": "<ft-breadcrumb data-demo></ft-breadcrumb>",
+      "attributes": {
+        "links": [
+          {
+            "label": "Accueil",
+            "href": "#accueil"
+          },
+          {
+            "label": "Mes démarches",
+            "href": "#demarches"
+          },
+          {
+            "label": "Mes candidatures",
+            "href": "#candidatures"
+          },
+          {
+            "label": "Pièces justificatives"
+          }
+        ]
+      }
+    }
+  ],
+  "events": []
+}

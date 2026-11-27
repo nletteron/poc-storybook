@@ -1,0 +1,30 @@
+{
+  "module": "FTCardError",
+  "variants": [
+    {
+      "name": "Erreur404",
+      "html": "<ft-carderror data-demo></ft-carderror>",
+      "attributes": {
+        "code": "404",
+        "home-url": "#accueil"
+      }
+    },
+    {
+      "name": "Erreur403",
+      "html": "<ft-carderror data-demo></ft-carderror>",
+      "attributes": {
+        "code": "403",
+        "home-url": "#accueil"
+      }
+    },
+    {
+      "name": "Erreur503",
+      "html": "<ft-carderror data-demo></ft-carderror>",
+      "attributes": {
+        "code": "503",
+        "home-url": "#accueil"
+      }
+    }
+  ],
+  "events": []
+}

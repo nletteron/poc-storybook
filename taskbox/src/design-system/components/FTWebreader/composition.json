@@ -1,0 +1,13 @@
+{
+  "module": "FTWebreader",
+  "variants": [
+    {
+      "name": "Lecture",
+      "html": "<main id=\"main\" data-ft-webreader><h1>Bienvenue dans votre espace</h1><p>Retrouvez vos démarches et préparez votre prochain rendez-vous avec France Travail.</p></main><ft-webreader data-demo></ft-webreader>",
+      "attributes": {}
+    }
+  ],
+  "events": [
+    "ft-webreader-speech-ended"
+  ]
+}

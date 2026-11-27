@@ -1,0 +1,9 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "Textarea" %}
+<label class="form-label" for="message">Votre message</label><textarea data-demo id="message" class="form-control" data-ft-charcounter maxlength="140"></textarea>
+{% elif example == "PresDeLaLimite" %}
+<label class="form-label" for="message">Votre message</label><textarea data-demo id="message" class="form-control" data-ft-charcounter maxlength="30">Un message presque complet.</textarea>
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}

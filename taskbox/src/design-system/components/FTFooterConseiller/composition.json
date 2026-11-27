@@ -1,0 +1,26 @@
+{
+  "module": "FTFooterConseiller",
+  "variants": [
+    {
+      "name": "Application",
+      "html": "<ft-footer-conseiller data-demo></ft-footer-conseiller>",
+      "attributes": {
+        "src": "./dsft/studio/logos/marque/Logo_France_Travail_RVB_Horizontal_Coul_Positif.svg",
+        "name": "Mon application",
+        "links": [
+          {
+            "label": "Aide",
+            "href": "#aide"
+          },
+          {
+            "label": "Accessibilité",
+            "href": "#accessibilite"
+          }
+        ]
+      }
+    }
+  ],
+  "events": [
+    "ft-footer-conseiller-contrast"
+  ]
+}

@@ -1,0 +1,13 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "top" %}
+<button data-demo{% if attributes["data-ft-tooltip"] is defined and attributes["data-ft-tooltip"] is not none %} data-ft-tooltip="{{ attributes["data-ft-tooltip"] | attributeValue }}"{% endif %}{% if attributes["data-ft-placement"] is defined and attributes["data-ft-placement"] is not none %} data-ft-placement="{{ attributes["data-ft-placement"] | attributeValue }}"{% endif %} class="btn btn-secondary"><span class="btn-content">Informations</span></button>
+{% elif example == "right" %}
+<button data-demo{% if attributes["data-ft-tooltip"] is defined and attributes["data-ft-tooltip"] is not none %} data-ft-tooltip="{{ attributes["data-ft-tooltip"] | attributeValue }}"{% endif %}{% if attributes["data-ft-placement"] is defined and attributes["data-ft-placement"] is not none %} data-ft-placement="{{ attributes["data-ft-placement"] | attributeValue }}"{% endif %} class="btn btn-secondary"><span class="btn-content">Informations</span></button>
+{% elif example == "bottom" %}
+<button data-demo{% if attributes["data-ft-tooltip"] is defined and attributes["data-ft-tooltip"] is not none %} data-ft-tooltip="{{ attributes["data-ft-tooltip"] | attributeValue }}"{% endif %}{% if attributes["data-ft-placement"] is defined and attributes["data-ft-placement"] is not none %} data-ft-placement="{{ attributes["data-ft-placement"] | attributeValue }}"{% endif %} class="btn btn-secondary"><span class="btn-content">Informations</span></button>
+{% elif example == "left" %}
+<button data-demo{% if attributes["data-ft-tooltip"] is defined and attributes["data-ft-tooltip"] is not none %} data-ft-tooltip="{{ attributes["data-ft-tooltip"] | attributeValue }}"{% endif %}{% if attributes["data-ft-placement"] is defined and attributes["data-ft-placement"] is not none %} data-ft-placement="{{ attributes["data-ft-placement"] | attributeValue }}"{% endif %} class="btn btn-secondary"><span class="btn-content">Informations</span></button>
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}

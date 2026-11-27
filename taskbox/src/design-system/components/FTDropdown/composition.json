@@ -1,0 +1,25 @@
+{
+  "module": "FTDropdown",
+  "variants": [
+    {
+      "name": "Standard",
+      "html": "<ft-dropdown data-demo><a class=\"dropdown-item\" href=\"#profil\">Mon profil</a><a class=\"dropdown-item\" href=\"#dossier\">Mon dossier</a></ft-dropdown>",
+      "attributes": {
+        "label": "Mon espace",
+        "btnclass": "btn-secondary"
+      }
+    },
+    {
+      "name": "Primaire",
+      "html": "<ft-dropdown data-demo><button class=\"dropdown-item\">Télécharger</button><button class=\"dropdown-item\">Imprimer</button></ft-dropdown>",
+      "attributes": {
+        "label": "Actions",
+        "btnclass": "btn-primary"
+      }
+    }
+  ],
+  "events": [
+    "ft-dropdown-close",
+    "ft-dropdown-show"
+  ]
+}

@@ -1,0 +1,8 @@
+@switch (config.example) {
+  @case ("Standard") {
+    <button type="button" class="btn btn-primary" data-action="open"><span class="btn-content">Ouvrir la fenêtre</span></button><ft-modalside data-demo [attr.label]="values['label']"><h2 slot="title">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-modalside>
+  }
+  @case ("AvecPied") {
+    <button type="button" class="btn btn-primary" data-action="open"><span class="btn-content">Ouvrir le volet</span></button><ft-modalside data-demo [attr.label]="values['label']"><p>Filtres de recherche</p><button slot="footer" class="btn btn-primary" data-action="close">Appliquer</button></ft-modalside>
+  }
+}

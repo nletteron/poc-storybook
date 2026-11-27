@@ -1,0 +1,11 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "Erreur404" %}
+<ft-carderror data-demo{% if attributes["code"] is defined and attributes["code"] is not none %} code="{{ attributes["code"] | attributeValue }}"{% endif %}{% if attributes["home-url"] is defined and attributes["home-url"] is not none %} home-url="{{ attributes["home-url"] | attributeValue }}"{% endif %}></ft-carderror>
+{% elif example == "Erreur403" %}
+<ft-carderror data-demo{% if attributes["code"] is defined and attributes["code"] is not none %} code="{{ attributes["code"] | attributeValue }}"{% endif %}{% if attributes["home-url"] is defined and attributes["home-url"] is not none %} home-url="{{ attributes["home-url"] | attributeValue }}"{% endif %}></ft-carderror>
+{% elif example == "Erreur503" %}
+<ft-carderror data-demo{% if attributes["code"] is defined and attributes["code"] is not none %} code="{{ attributes["code"] | attributeValue }}"{% endif %}{% if attributes["home-url"] is defined and attributes["home-url"] is not none %} home-url="{{ attributes["home-url"] | attributeValue }}"{% endif %}></ft-carderror>
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}

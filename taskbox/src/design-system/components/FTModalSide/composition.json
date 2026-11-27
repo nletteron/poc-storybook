@@ -1,0 +1,30 @@
+{
+  "module": "FTModalSide",
+  "variants": [
+    {
+      "name": "Standard",
+      "html": "<button type=\"button\" class=\"btn btn-primary\" data-action=\"open\"><span class=\"btn-content\">Ouvrir la fenêtre</span></button><ft-modalside data-demo><h2 slot=\"title\">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-modalside>",
+      "attributes": {
+        "label": "Détails du dossier"
+      }
+    },
+    {
+      "name": "AvecPied",
+      "html": "<button type=\"button\" class=\"btn btn-primary\" data-action=\"open\"><span class=\"btn-content\">Ouvrir le volet</span></button><ft-modalside data-demo><p>Filtres de recherche</p><button slot=\"footer\" class=\"btn btn-primary\" data-action=\"close\">Appliquer</button></ft-modalside>",
+      "attributes": {
+        "label": "Filtres"
+      }
+    }
+  ],
+  "events": [
+    "ft-modal-show",
+    "ft-modal-shown",
+    "ft-modal-hide",
+    "ft-modal-hide-prevented",
+    "ft-modal-hidden",
+    "ft-modal-dismissed",
+    "ft-modal-dismissed-prevented",
+    "ft-modal-accepted",
+    "ft-modal-accepted-prevented"
+  ]
+}

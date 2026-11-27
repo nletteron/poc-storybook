@@ -1,0 +1,15 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "xs" %}
+<ft-spinner data-demo{% if attributes["size"] is defined and attributes["size"] is not none %} size="{{ attributes["size"] | attributeValue }}"{% endif %}{% if attributes["done"] is defined and attributes["done"] is not none %} done="{{ attributes["done"] | attributeValue }}"{% endif %}{% if attributes["label"] is defined and attributes["label"] is not none %} label="{{ attributes["label"] | attributeValue }}"{% endif %}></ft-spinner>
+{% elif example == "sm" %}
+<ft-spinner data-demo{% if attributes["size"] is defined and attributes["size"] is not none %} size="{{ attributes["size"] | attributeValue }}"{% endif %}{% if attributes["done"] is defined and attributes["done"] is not none %} done="{{ attributes["done"] | attributeValue }}"{% endif %}{% if attributes["label"] is defined and attributes["label"] is not none %} label="{{ attributes["label"] | attributeValue }}"{% endif %}></ft-spinner>
+{% elif example == "default" %}
+<ft-spinner data-demo{% if attributes["size"] is defined and attributes["size"] is not none %} size="{{ attributes["size"] | attributeValue }}"{% endif %}{% if attributes["done"] is defined and attributes["done"] is not none %} done="{{ attributes["done"] | attributeValue }}"{% endif %}{% if attributes["label"] is defined and attributes["label"] is not none %} label="{{ attributes["label"] | attributeValue }}"{% endif %}></ft-spinner>
+{% elif example == "lg" %}
+<ft-spinner data-demo{% if attributes["size"] is defined and attributes["size"] is not none %} size="{{ attributes["size"] | attributeValue }}"{% endif %}{% if attributes["done"] is defined and attributes["done"] is not none %} done="{{ attributes["done"] | attributeValue }}"{% endif %}{% if attributes["label"] is defined and attributes["label"] is not none %} label="{{ attributes["label"] | attributeValue }}"{% endif %}></ft-spinner>
+{% elif example == "Termine" %}
+<ft-spinner data-demo{% if attributes["size"] is defined and attributes["size"] is not none %} size="{{ attributes["size"] | attributeValue }}"{% endif %}{% if attributes["done"] is defined and attributes["done"] is not none %} done="{{ attributes["done"] | attributeValue }}"{% endif %}{% if attributes["label"] is defined and attributes["label"] is not none %} label="{{ attributes["label"] | attributeValue }}"{% endif %}></ft-spinner>
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}

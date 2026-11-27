@@ -1,0 +1,23 @@
+@switch (config.example) {
+  @case ("Standard") {
+    <ft-datepicker data-demo [attr.value]="values['value']" [attr.required]="values['required']" [attr.disabled]="values['disabled']" [attr.readonly]="values['readonly']" [attr.valid]="values['valid']"><span slot="label">Date du rendez-vous</span></ft-datepicker>
+  }
+  @case ("Renseigne") {
+    <ft-datepicker data-demo [attr.value]="values['value']" [attr.required]="values['required']" [attr.disabled]="values['disabled']" [attr.readonly]="values['readonly']" [attr.valid]="values['valid']"><span slot="label">Date du rendez-vous</span></ft-datepicker>
+  }
+  @case ("Obligatoire") {
+    <ft-datepicker data-demo [attr.value]="values['value']" [attr.required]="values['required']" [attr.disabled]="values['disabled']" [attr.readonly]="values['readonly']" [attr.valid]="values['valid']"><span slot="label">Date du rendez-vous</span><span slot="label-append">Obligatoire</span></ft-datepicker>
+  }
+  @case ("Invalide") {
+    <ft-datepicker data-demo [attr.value]="values['value']" [attr.required]="values['required']" [attr.disabled]="values['disabled']" [attr.readonly]="values['readonly']" [attr.valid]="values['valid']"><span slot="label">Date du rendez-vous</span><span slot="error">Saisissez une date valide.</span></ft-datepicker>
+  }
+  @case ("Desactive") {
+    <ft-datepicker data-demo [attr.value]="values['value']" [attr.required]="values['required']" [attr.disabled]="values['disabled']" [attr.readonly]="values['readonly']" [attr.valid]="values['valid']"><span slot="label">Date du rendez-vous</span></ft-datepicker>
+  }
+  @case ("LectureSeule") {
+    <ft-datepicker data-demo [attr.value]="values['value']" [attr.required]="values['required']" [attr.disabled]="values['disabled']" [attr.readonly]="values['readonly']" [attr.valid]="values['valid']"><span slot="label">Date du rendez-vous</span></ft-datepicker>
+  }
+  @case ("DialogueCalendrier") {
+    <ft-datepicker data-demo [attr.value]="values['value']" [attr.required]="values['required']" [attr.disabled]="values['disabled']" [attr.readonly]="values['readonly']" [attr.valid]="values['valid']"><span slot="label">Date du rendez-vous</span></ft-datepicker>
+  }
+}

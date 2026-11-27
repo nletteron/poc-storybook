@@ -1,0 +1,9 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "Standard" %}
+<button type="button" class="btn btn-primary" data-action="open"><span class="btn-content">Ouvrir la fenêtre</span></button><ft-modalside data-demo{% if attributes["label"] is defined and attributes["label"] is not none %} label="{{ attributes["label"] | attributeValue }}"{% endif %}><h2 slot="title">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-modalside>
+{% elif example == "AvecPied" %}
+<button type="button" class="btn btn-primary" data-action="open"><span class="btn-content">Ouvrir le volet</span></button><ft-modalside data-demo{% if attributes["label"] is defined and attributes["label"] is not none %} label="{{ attributes["label"] | attributeValue }}"{% endif %}><p>Filtres de recherche</p><button slot="footer" class="btn btn-primary" data-action="close">Appliquer</button></ft-modalside>
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}

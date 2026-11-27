@@ -1,0 +1,11 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "Centre" %}
+<button type="button" class="btn btn-primary" data-action="open"><span class="btn-content">Ouvrir la fenêtre</span></button><ft-dialog data-demo{% if attributes["type"] is defined and attributes["type"] is not none %} type="{{ attributes["type"] | attributeValue }}"{% endif %}{% if attributes["static-backdrop"] is defined and attributes["static-backdrop"] is not none %} static-backdrop="{{ attributes["static-backdrop"] | attributeValue }}"{% endif %}><h2 slot="title">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-dialog>
+{% elif example == "Lateral" %}
+<button type="button" class="btn btn-primary" data-action="open"><span class="btn-content">Ouvrir la fenêtre</span></button><ft-dialog data-demo{% if attributes["type"] is defined and attributes["type"] is not none %} type="{{ attributes["type"] | attributeValue }}"{% endif %}{% if attributes["static-backdrop"] is defined and attributes["static-backdrop"] is not none %} static-backdrop="{{ attributes["static-backdrop"] | attributeValue }}"{% endif %}><h2 slot="title">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-dialog>
+{% elif example == "FondStatique" %}
+<button type="button" class="btn btn-primary" data-action="open"><span class="btn-content">Ouvrir la fenêtre</span></button><ft-dialog data-demo{% if attributes["type"] is defined and attributes["type"] is not none %} type="{{ attributes["type"] | attributeValue }}"{% endif %}{% if attributes["static-backdrop"] is defined and attributes["static-backdrop"] is not none %} static-backdrop="{{ attributes["static-backdrop"] | attributeValue }}"{% endif %}><h2 slot="title">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-dialog>
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}

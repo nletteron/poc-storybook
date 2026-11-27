@@ -1,0 +1,48 @@
+{
+  "module": "FTAlert",
+  "variants": [
+    {
+      "name": "info",
+      "html": "<ft-alert data-demo><p>Votre dossier a été mis à jour.</p></ft-alert>",
+      "attributes": {
+        "version": "info",
+        "notify": false
+      }
+    },
+    {
+      "name": "success",
+      "html": "<ft-alert data-demo><p>Votre dossier a été mis à jour.</p></ft-alert>",
+      "attributes": {
+        "version": "success",
+        "notify": false
+      }
+    },
+    {
+      "name": "warning",
+      "html": "<ft-alert data-demo><p>Votre dossier a été mis à jour.</p></ft-alert>",
+      "attributes": {
+        "version": "warning",
+        "notify": false
+      }
+    },
+    {
+      "name": "error",
+      "html": "<ft-alert data-demo><p>Votre dossier a été mis à jour.</p></ft-alert>",
+      "attributes": {
+        "version": "error",
+        "notify": false
+      }
+    },
+    {
+      "name": "Fermeture",
+      "html": "<button id=\"retour\" class=\"btn btn-secondary\">Reprendre ma démarche</button><ft-alert data-demo><p>Votre demande est enregistrée.</p></ft-alert>",
+      "attributes": {
+        "version": "success",
+        "nextfocus": "retour"
+      }
+    }
+  ],
+  "events": [
+    "ft-alert-close"
+  ]
+}

@@ -1,0 +1,7 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "Decouverte" %}
+<p>Insérer un composant pour vérifier la découverte du DOM.</p><button type="button" class="btn btn-primary" data-action="add-spinner"><span class="btn-content">Ajouter un spinner</span></button><div id="dynamic-components"></div><output id="loader-state"></output>
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}

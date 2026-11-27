@@ -1,0 +1,36 @@
+{
+  "module": "FTDialog",
+  "variants": [
+    {
+      "name": "Centre",
+      "html": "<button type=\"button\" class=\"btn btn-primary\" data-action=\"open\"><span class=\"btn-content\">Ouvrir la fenêtre</span></button><ft-dialog data-demo><h2 slot=\"title\">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-dialog>",
+      "attributes": {
+        "type": "center",
+        "static-backdrop": false
+      }
+    },
+    {
+      "name": "Lateral",
+      "html": "<button type=\"button\" class=\"btn btn-primary\" data-action=\"open\"><span class=\"btn-content\">Ouvrir la fenêtre</span></button><ft-dialog data-demo><h2 slot=\"title\">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-dialog>",
+      "attributes": {
+        "type": "side"
+      }
+    },
+    {
+      "name": "FondStatique",
+      "html": "<button type=\"button\" class=\"btn btn-primary\" data-action=\"open\"><span class=\"btn-content\">Ouvrir la fenêtre</span></button><ft-dialog data-demo><h2 slot=\"title\">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-dialog>",
+      "attributes": {
+        "type": "center",
+        "static-backdrop": true
+      }
+    }
+  ],
+  "events": [
+    "ft-dialog-show",
+    "ft-dialog-shown",
+    "ft-dialog-hide",
+    "ft-dialog-hidden",
+    "ft-dialog-dismissed",
+    "ft-dialog-accepted"
+  ]
+}

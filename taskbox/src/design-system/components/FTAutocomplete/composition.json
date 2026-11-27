@@ -1,0 +1,38 @@
+{
+  "module": "FTAutocomplete",
+  "variants": [
+    {
+      "name": "Recherche",
+      "html": "<div class=\"autocomplete\"><label class=\"form-label\" for=\"ville\">Rechercher une ville</label><div class=\"form-control-wrapper\"><input class=\"form-control autocomplete-input\" id=\"ville\" name=\"ville\" type=\"text\" autocomplete=\"off\" placeholder=\" \" /><ft-autocomplete data-demo></ft-autocomplete></div></div>",
+      "attributes": {
+        "input-id": "ville",
+        "label-property": "label",
+        "debounce": 100
+      },
+      "setup": "Recherche"
+    },
+    {
+      "name": "SansResultat",
+      "html": "<div class=\"autocomplete\"><label class=\"form-label\" for=\"ville\">Rechercher une ville</label><div class=\"form-control-wrapper\"><input class=\"form-control autocomplete-input\" id=\"ville\" name=\"ville\" type=\"text\" autocomplete=\"off\" placeholder=\" \" /><ft-autocomplete data-demo></ft-autocomplete></div></div>",
+      "attributes": {
+        "input-id": "ville",
+        "label-property": "label",
+        "debounce": 100
+      },
+      "setup": "SansResultat"
+    },
+    {
+      "name": "Erreur",
+      "html": "<div class=\"autocomplete\"><label class=\"form-label\" for=\"ville\">Rechercher une ville</label><div class=\"form-control-wrapper\"><input class=\"form-control autocomplete-input\" id=\"ville\" name=\"ville\" type=\"text\" autocomplete=\"off\" placeholder=\" \" /><ft-autocomplete data-demo></ft-autocomplete></div></div>",
+      "attributes": {
+        "input-id": "ville",
+        "label-property": "label",
+        "debounce": 100
+      },
+      "setup": "Erreur"
+    }
+  ],
+  "events": [
+    "ft-autocomplete-change"
+  ]
+}

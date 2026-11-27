@@ -1,0 +1,16 @@
+{
+  "module": "FTCollapseDirective",
+  "variants": [
+    {
+      "name": "Standard",
+      "html": "<button data-demo class=\"btn btn-secondary\" data-ft-collapse=\"details\"><span class=\"btn-content\">Détails</span></button><div id=\"details\"><p>Votre conseiller vous accompagne.</p></div>",
+      "attributes": {}
+    },
+    {
+      "name": "TexteAlternatif",
+      "html": "<button data-demo class=\"btn btn-secondary\" data-ft-collapse=\"details\" data-ft-collapse-alternative-txt=\"Masquer\"><span class=\"btn-content\">Afficher</span></button><div id=\"details\"><p>Liste des pièces à fournir.</p></div>",
+      "attributes": {}
+    }
+  ],
+  "events": []
+}

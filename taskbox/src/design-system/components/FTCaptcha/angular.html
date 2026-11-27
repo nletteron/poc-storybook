@@ -1,0 +1,14 @@
+@switch (config.example) {
+  @case ("Texte") {
+    <ft-captcha data-demo [attr.mode]="values['mode']" [attr.length]="values['length']" [attr.timer]="values['timer']"></ft-captcha><button type="button" class="btn btn-primary" data-action="validate"><span class="btn-content">Vérifier</span></button>
+  }
+  @case ("Calcul") {
+    <ft-captcha data-demo [attr.mode]="values['mode']" [attr.length]="values['length']" [attr.timer]="values['timer']"></ft-captcha><button type="button" class="btn btn-primary" data-action="validate"><span class="btn-content">Vérifier</span></button>
+  }
+  @case ("DistantSimule") {
+    <p class="alert alert-info">Service de challenge simulé dans cette démonstration.</p><ft-captcha-distant data-demo [attr.mode]="values['mode']" [attr.length]="values['length']" [attr.timer]="values['timer']"></ft-captcha-distant>
+  }
+  @case ("DistantRefuse") {
+    <p class="alert alert-info">Simulation d’un refus du serveur.</p><ft-captcha-distant data-demo [attr.mode]="values['mode']" [attr.length]="values['length']" [attr.timer]="values['timer']"></ft-captcha-distant>
+  }
+}

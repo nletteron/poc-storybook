@@ -1,0 +1,13 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "default" %}
+<button type="button" class="btn btn-primary" data-action="open"><span class="btn-content">Ouvrir la fenêtre</span></button><ft-modal data-demo{% if attributes["size"] is defined and attributes["size"] is not none %} size="{{ attributes["size"] | attributeValue }}"{% endif %}{% if attributes["configuration"] is defined and attributes["configuration"] is not none %} configuration="{{ attributes["configuration"] | attributeValue }}"{% endif %}><h2 slot="title">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-modal>
+{% elif example == "sm" %}
+<button type="button" class="btn btn-primary" data-action="open"><span class="btn-content">Ouvrir la fenêtre</span></button><ft-modal data-demo{% if attributes["size"] is defined and attributes["size"] is not none %} size="{{ attributes["size"] | attributeValue }}"{% endif %}{% if attributes["configuration"] is defined and attributes["configuration"] is not none %} configuration="{{ attributes["configuration"] | attributeValue }}"{% endif %}><h2 slot="title">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-modal>
+{% elif example == "lg" %}
+<button type="button" class="btn btn-primary" data-action="open"><span class="btn-content">Ouvrir la fenêtre</span></button><ft-modal data-demo{% if attributes["size"] is defined and attributes["size"] is not none %} size="{{ attributes["size"] | attributeValue }}"{% endif %}{% if attributes["configuration"] is defined and attributes["configuration"] is not none %} configuration="{{ attributes["configuration"] | attributeValue }}"{% endif %}><h2 slot="title">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-modal>
+{% elif example == "xl" %}
+<button type="button" class="btn btn-primary" data-action="open"><span class="btn-content">Ouvrir la fenêtre</span></button><ft-modal data-demo{% if attributes["size"] is defined and attributes["size"] is not none %} size="{{ attributes["size"] | attributeValue }}"{% endif %}{% if attributes["configuration"] is defined and attributes["configuration"] is not none %} configuration="{{ attributes["configuration"] | attributeValue }}"{% endif %}><h2 slot="title">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-modal>
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}

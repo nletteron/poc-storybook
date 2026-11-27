@@ -1,0 +1,116 @@
+{
+  "module": "FTStepper",
+  "variants": [
+    {
+      "name": "Bureau",
+      "html": "<ft-stepper data-demo></ft-stepper>",
+      "attributes": {
+        "steps": [
+          {
+            "label": "Informations",
+            "path": "informations",
+            "substepAsPages": true
+          },
+          {
+            "label": "Documents",
+            "path": "documents",
+            "substepAsPages": true
+          },
+          {
+            "label": "Confirmation",
+            "path": "confirmation",
+            "substepAsPages": true
+          }
+        ],
+        "current-path": "documents",
+        "version": "desktop"
+      }
+    },
+    {
+      "name": "Mobile",
+      "html": "<ft-stepper data-demo></ft-stepper>",
+      "attributes": {
+        "steps": [
+          {
+            "label": "Informations",
+            "path": "informations",
+            "substepAsPages": true
+          },
+          {
+            "label": "Documents",
+            "path": "documents",
+            "substepAsPages": true
+          },
+          {
+            "label": "Confirmation",
+            "path": "confirmation",
+            "substepAsPages": true
+          }
+        ],
+        "current-path": "documents",
+        "version": "mobile"
+      }
+    },
+    {
+      "name": "SousEtapes",
+      "html": "<ft-stepper data-demo></ft-stepper>",
+      "attributes": {
+        "steps": [
+          {
+            "label": "Informations",
+            "path": "informations",
+            "substepAsPages": true,
+            "subSteps": [
+              {
+                "label": "Identité",
+                "path": "identite"
+              },
+              {
+                "label": "Coordonnées",
+                "path": "coordonnees"
+              }
+            ]
+          },
+          {
+            "label": "Documents",
+            "path": "documents",
+            "substepAsPages": true
+          },
+          {
+            "label": "Confirmation",
+            "path": "confirmation",
+            "substepAsPages": true
+          }
+        ],
+        "current-path": "coordonnees",
+        "version": "desktop"
+      }
+    },
+    {
+      "name": "Edition",
+      "html": "<ft-stepper-edition data-demo></ft-stepper-edition>",
+      "attributes": {
+        "steps": [
+          {
+            "label": "Informations",
+            "path": "informations",
+            "substepAsPages": true
+          },
+          {
+            "label": "Documents",
+            "path": "documents",
+            "substepAsPages": true
+          },
+          {
+            "label": "Confirmation",
+            "path": "confirmation",
+            "substepAsPages": true
+          }
+        ],
+        "current-path": "documents",
+        "version": "desktop"
+      }
+    }
+  ],
+  "events": []
+}

@@ -1,0 +1,12 @@
+{
+  "module": "FTUtils",
+  "variants": [
+    {
+      "name": "Conversions",
+      "html": "<label for=\"boolean-value\" class=\"form-label\">Valeur booléenne</label><select id=\"boolean-value\" class=\"form-control\"><option>true</option><option>false</option></select><pre id=\"utils-result\"></pre>",
+      "attributes": {},
+      "setup": "utils"
+    }
+  ],
+  "events": []
+}

@@ -1,0 +1,9 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "ShadowDom" %}
+<poc-element data-demo{% if attributes["label"] is defined and attributes["label"] is not none %} label="{{ attributes["label"] | attributeValue }}"{% endif %} label="Bonjour depuis FTElement"></poc-element>
+{% elif example == "SansShadowDom" %}
+<poc-light-element data-demo{% if attributes["label"] is defined and attributes["label"] is not none %} label="{{ attributes["label"] | attributeValue }}"{% endif %}></poc-light-element>
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}

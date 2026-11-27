@@ -1,0 +1,7 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "Actions" %}
+<div class="dropdown"><button class="btn btn-secondary" data-demo data-ft-dropdown="actions"><span class="btn-content">Actions</span></button><div id="actions" class="dropdown-menu"><button class="dropdown-item">Télécharger</button><button class="dropdown-item">Imprimer</button></div></div>
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}

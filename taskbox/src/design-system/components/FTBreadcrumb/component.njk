@@ -1,0 +1,9 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "Standard" %}
+<ft-breadcrumb data-demo{% if attributes["links"] is defined and attributes["links"] is not none %} links="{{ attributes["links"] | attributeValue }}"{% endif %}></ft-breadcrumb>
+{% elif example == "CheminLong" %}
+<ft-breadcrumb data-demo{% if attributes["links"] is defined and attributes["links"] is not none %} links="{{ attributes["links"] | attributeValue }}"{% endif %}></ft-breadcrumb>
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}

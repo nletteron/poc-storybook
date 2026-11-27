@@ -1,0 +1,27 @@
+{
+  "module": "FTProgressbar",
+  "variants": [
+    {
+      "name": "Progression0",
+      "html": "<ft-progressbar data-demo>Complétude de votre profil</ft-progressbar>",
+      "attributes": {
+        "percent": 0
+      }
+    },
+    {
+      "name": "Progression45",
+      "html": "<ft-progressbar data-demo>Complétude de votre profil</ft-progressbar>",
+      "attributes": {
+        "percent": 45
+      }
+    },
+    {
+      "name": "Progression100",
+      "html": "<ft-progressbar data-demo>Complétude de votre profil</ft-progressbar>",
+      "attributes": {
+        "percent": 100
+      }
+    }
+  ],
+  "events": []
+}

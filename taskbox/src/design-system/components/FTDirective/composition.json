@@ -1,0 +1,12 @@
+{
+  "module": "FTDirective",
+  "variants": [
+    {
+      "name": "DirectivePersonnalisee",
+      "html": "<button class=\"btn btn-secondary\" data-demo data-poc-toggle><span class=\"btn-content\">Activer</span></button><p id=\"directive-result\">Inactif</p>",
+      "attributes": {},
+      "setup": "directive"
+    }
+  ],
+  "events": []
+}

@@ -1,0 +1,29 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="France Travail/Présentation" />
+
+# Design System France Travail
+
+Les **32 modules** du dépôt public sont disponibles dans ce catalogue avec **92 stories** : composants, directives et infrastructure. Chaque page Docs réunit les implémentations **Angular, React, JavaScript et Nunjucks** et leurs aperçus exécutables. Les exemples utilisent les sources officielles sous licence MIT.
+
+Choisissez une famille dans la navigation. Dans chaque page **Docs**, les onglets **Angular**, **React**, **JavaScript** et **Nunjucks** affichent l’aperçu et les sources de la technologie sélectionnée. La variante commune et les attributs JSON sont conservés au changement d’onglet. Dans les stories, les **Controls** modifient les attributs et le contrôle **Implémentation** choisit le moteur.
+
+Les familles couvrent les formulaires, la navigation, les messages, les fenêtres, les structures de page, le tri de données et l’accessibilité. Les variantes de header, footer, stepper, calendrier et captcha sont incluses.
+
+## Essayer les interactions
+
+- Ouvrir le calendrier et choisir une date.
+- Saisir « Pa » dans l’autocomplétion et sélectionner Paris.
+- Choisir un créneau, changer de page ou trier le tableau.
+- Ouvrir une fenêtre et vérifier sa fermeture au clavier.
+- Déplier **Dernier événement émis** pour observer le nom et les données de l’événement.
+
+Chaque exemple s’exécute dans une iframe pour isoler ses identifiants, styles et dialogues. Les liens métier sont neutralisés. La recherche utilise des données locales et le captcha distant un service simulé signalé dans les stories. La lecture vocale utilise les voix du navigateur.
+
+## Documentation du projet
+
+Le dossier **documentations/**, à la racine de poc-storybook et à l’extérieur de taskbox, contient le guide d’installation, l’architecture, le plan de recette et une fiche de tâches pour chacun des 32 modules.
+
+Le cœur officiel, les composants par environnement, les compositions, le CSS, les stories et la documentation sont séparés. Angular utilise des composants standalone et des templates dédiés ; React gère le montage et le nettoyage ; JavaScript utilise le DOM natif ; Nunjucks produit le HTML à partir de macros précompilées puis utilise les comportements JavaScript communs.
+
+[Dépôt officiel France Travail](https://github.com/France-Travail/webco-design-system)

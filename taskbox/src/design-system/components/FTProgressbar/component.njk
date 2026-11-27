@@ -1,0 +1,11 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "Progression0" %}
+<ft-progressbar data-demo{% if attributes["percent"] is defined and attributes["percent"] is not none %} percent="{{ attributes["percent"] | attributeValue }}"{% endif %}>Complétude de votre profil</ft-progressbar>
+{% elif example == "Progression45" %}
+<ft-progressbar data-demo{% if attributes["percent"] is defined and attributes["percent"] is not none %} percent="{{ attributes["percent"] | attributeValue }}"{% endif %}>Complétude de votre profil</ft-progressbar>
+{% elif example == "Progression100" %}
+<ft-progressbar data-demo{% if attributes["percent"] is defined and attributes["percent"] is not none %} percent="{{ attributes["percent"] | attributeValue }}"{% endif %}>Complétude de votre profil</ft-progressbar>
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}

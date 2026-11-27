@@ -1,0 +1,11 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "Candidat" %}
+<ft-footer data-demo{% if attributes["espace"] is defined and attributes["espace"] is not none %} espace="{{ attributes["espace"] | attributeValue }}"{% endif %}></ft-footer>
+{% elif example == "Professionnel" %}
+<ft-footer data-demo{% if attributes["espace"] is defined and attributes["espace"] is not none %} espace="{{ attributes["espace"] | attributeValue }}"{% endif %}></ft-footer>
+{% elif example == "Maintenance" %}
+<ft-footer-maintenance data-demo{% if attributes["espace"] is defined and attributes["espace"] is not none %} espace="{{ attributes["espace"] | attributeValue }}"{% endif %}></ft-footer-maintenance>
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}

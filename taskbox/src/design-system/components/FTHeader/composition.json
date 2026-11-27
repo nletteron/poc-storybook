@@ -1,0 +1,103 @@
+{
+  "module": "FTHeader",
+  "variants": [
+    {
+      "name": "Candidat",
+      "html": "<ft-header data-demo></ft-header>",
+      "attributes": {
+        "espace": "candidat",
+        "connecte": false
+      }
+    },
+    {
+      "name": "Professionnel",
+      "html": "<ft-header data-demo></ft-header>",
+      "attributes": {
+        "espace": "pro",
+        "connecte": false
+      }
+    },
+    {
+      "name": "Connecte",
+      "html": "<ft-header data-demo></ft-header>",
+      "attributes": {
+        "espace": "candidat",
+        "connecte": true,
+        "utilisateur": "Camille Martin",
+        "notifications": 3
+      }
+    },
+    {
+      "name": "Web",
+      "html": "<ft-header-web data-demo></ft-header-web>",
+      "attributes": {
+        "config": {
+          "logo": {
+            "marianne": true,
+            "href": "#accueil",
+            "title": "Mon application",
+            "src": "./dsft/studio/logos/marque/Logo_France_Travail_RVB_Horizontal_Coul_Positif.svg",
+            "width": "120",
+            "height": "60",
+            "isApplication": true,
+            "description": "Espace de travail"
+          },
+          "menu": [
+            {
+              "content": "Accueil",
+              "href": "#accueil",
+              "current": true
+            },
+            {
+              "content": "Mes démarches",
+              "href": "#demarches"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Agent",
+      "html": "<ft-header-agent data-demo></ft-header-agent>",
+      "attributes": {
+        "config": {
+          "logo": {
+            "marianne": true,
+            "href": "#accueil",
+            "title": "Mon application",
+            "src": "./dsft/studio/logos/marque/Logo_France_Travail_RVB_Horizontal_Coul_Positif.svg",
+            "width": "120",
+            "height": "60",
+            "isApplication": true,
+            "description": "Espace de travail"
+          },
+          "menu": [
+            {
+              "content": "Accueil",
+              "href": "#accueil",
+              "current": true
+            },
+            {
+              "content": "Mes démarches",
+              "href": "#demarches"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Maintenance",
+      "html": "<ft-header-maintenance data-demo></ft-header-maintenance>",
+      "attributes": {
+        "espace": "candidat",
+        "connecte": false
+      }
+    }
+  ],
+  "events": [
+    "ft-header-skiplink",
+    "ft-modal-accepted",
+    "ft-modal-hidden",
+    "ft-header-alert-click"
+  ]
+}

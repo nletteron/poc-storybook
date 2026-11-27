@@ -1,0 +1,54 @@
+{
+  "module": "FTPagination",
+  "variants": [
+    {
+      "name": "Standard",
+      "html": "<ft-pagination data-demo></ft-pagination>",
+      "attributes": {
+        "total": 10,
+        "current": 1,
+        "variant": "light"
+      }
+    },
+    {
+      "name": "Intermediaire",
+      "html": "<ft-pagination data-demo></ft-pagination>",
+      "attributes": {
+        "total": 25,
+        "current": 12,
+        "variant": "light"
+      }
+    },
+    {
+      "name": "DernierePage",
+      "html": "<ft-pagination data-demo></ft-pagination>",
+      "attributes": {
+        "total": 10,
+        "current": 10,
+        "variant": "light"
+      }
+    },
+    {
+      "name": "UnePage",
+      "html": "<ft-pagination data-demo></ft-pagination>",
+      "attributes": {
+        "total": 1,
+        "current": 1,
+        "variant": "light"
+      }
+    },
+    {
+      "name": "Sombre",
+      "html": "<ft-pagination data-demo></ft-pagination>",
+      "attributes": {
+        "total": 10,
+        "current": 3,
+        "variant": "dark"
+      },
+      "dark": true
+    }
+  ],
+  "events": [
+    "ft-pagination-page-change"
+  ]
+}

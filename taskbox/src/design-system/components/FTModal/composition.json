@@ -1,0 +1,60 @@
+{
+  "module": "FTModal",
+  "variants": [
+    {
+      "name": "default",
+      "html": "<button type=\"button\" class=\"btn btn-primary\" data-action=\"open\"><span class=\"btn-content\">Ouvrir la fenêtre</span></button><ft-modal data-demo><h2 slot=\"title\">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-modal>",
+      "attributes": {
+        "size": "default",
+        "configuration": {
+          "acceptBtnTxt": "Confirmer",
+          "closeBtnTxt": "Annuler"
+        }
+      }
+    },
+    {
+      "name": "sm",
+      "html": "<button type=\"button\" class=\"btn btn-primary\" data-action=\"open\"><span class=\"btn-content\">Ouvrir la fenêtre</span></button><ft-modal data-demo><h2 slot=\"title\">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-modal>",
+      "attributes": {
+        "size": "sm",
+        "configuration": {
+          "acceptBtnTxt": "Confirmer",
+          "closeBtnTxt": "Annuler"
+        }
+      }
+    },
+    {
+      "name": "lg",
+      "html": "<button type=\"button\" class=\"btn btn-primary\" data-action=\"open\"><span class=\"btn-content\">Ouvrir la fenêtre</span></button><ft-modal data-demo><h2 slot=\"title\">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-modal>",
+      "attributes": {
+        "size": "lg",
+        "configuration": {
+          "acceptBtnTxt": "Confirmer",
+          "closeBtnTxt": "Annuler"
+        }
+      }
+    },
+    {
+      "name": "xl",
+      "html": "<button type=\"button\" class=\"btn btn-primary\" data-action=\"open\"><span class=\"btn-content\">Ouvrir la fenêtre</span></button><ft-modal data-demo><h2 slot=\"title\">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-modal>",
+      "attributes": {
+        "size": "xl",
+        "configuration": {
+          "acceptBtnTxt": "Confirmer",
+          "closeBtnTxt": "Annuler"
+        }
+      }
+    }
+  ],
+  "events": [
+    "ft-modal-show",
+    "ft-modal-shown",
+    "ft-modal-hide",
+    "ft-modal-hide-prevented",
+    "ft-modal-hidden",
+    "ft-modal-dismissed",
+    "ft-modal-dismissed-prevented",
+    "ft-modal-accepted",
+    "ft-modal-accepted-prevented"
+  ]
+}

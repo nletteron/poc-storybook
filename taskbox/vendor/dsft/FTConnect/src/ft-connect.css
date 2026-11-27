@@ -1,0 +1,210 @@
+:host {
+  /*** Palette d'univers ***/
+  --ft--color-primary: #283276;
+  --ft--color-primary-hover: #1b2256;
+  --ft--color-primary-active: #0f1438;
+
+  /*** Fonts ***/
+  --ft--font-size-text: 1rem;
+
+  /*** Buttons ***/
+  --ft--button-border-radius: 0.75rem;
+  --ft--button-lg-height: 3rem;
+  --ft--button-lg-padding-x: 1.25rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+*,
+*::before,
+*::after {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+img {
+  vertical-align: middle;
+  border-style: none;
+}
+
+button:focus:not(:focus-visible) {
+  outline: 0;
+}
+
+button {
+  margin: 0;
+  font-family: inherit;
+  overflow: visible;
+  text-transform: none;
+}
+
+button,
+[type="button"] {
+  -webkit-appearance: button;
+}
+
+button:not(:disabled) {
+  cursor: pointer;
+}
+
+.btn {
+  text-align: center;
+  vertical-align: middle;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  transition:
+    color 0.15s ease-in-out,
+    background-color 0.15s ease-in-out,
+    border-color 0.15s ease-in-out,
+    box-shadow 0.15s ease-in-out;
+  position: relative;
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  border-radius: var(--ft--button-border-radius);
+  text-decoration: none;
+  border: 1px solid transparent;
+  font-size: var(--ft--font-size-text);
+  line-height: 1;
+  font-weight: 500;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn {
+    -webkit-transition: none;
+    transition: none;
+  }
+}
+
+.btn:hover {
+  color: #2e2e31;
+  text-decoration: none;
+}
+
+.btn:focus {
+  outline: 0;
+  -webkit-box-shadow:
+    0 0 0 0.125rem #2e2e31 inset,
+    0 0 0 0.25rem #ffffff inset;
+  box-shadow:
+    0 0 0 0.125rem #2e2e31 inset,
+    0 0 0 0.25rem #ffffff inset;
+}
+
+.btn:disabled {
+  opacity: 0.65;
+}
+
+.btn-lg {
+  padding: 0 var(--ft--button-lg-padding-x);
+  min-height: var(--ft--button-lg-height);
+}
+
+.mr-2 {
+  margin-right: 0.5rem !important;
+}
+
+::selection {
+  background: var(--ft--color-primary);
+  color: #ffffff;
+}
+
+.dot-pink {
+  width: 0.25em;
+  height: 0.25em;
+  background: #f29fc5;
+  border-radius: 1em;
+  display: inline-block;
+  margin: 0 0.175em;
+}
+
+.btn:not(:disabled):not(.disabled):not([aria-disabled="true"]):active {
+  border-color: transparent;
+}
+
+.btn:not(:disabled):not(.disabled):not([aria-disabled="true"]):active:focus {
+  -webkit-box-shadow: none;
+  box-shadow: none;
+}
+
+.btn:not(.btn-link):not(.btn-reset):focus {
+  outline: 0;
+  -webkit-box-shadow: none;
+  box-shadow: none;
+  border-color: transparent;
+  -webkit-box-shadow:
+    0 0 0 0.125rem #2e2e31 inset,
+    0 0 0 0.25rem #ffffff inset;
+  box-shadow:
+    0 0 0 0.125rem #2e2e31 inset,
+    0 0 0 0.25rem #ffffff inset;
+}
+
+.btn:focus::before {
+  display: block;
+}
+
+.btn-transverse.dark {
+  background-color: var(--ft--color-primary);
+  border-color: var(--ft--color-primary);
+  color: #ffffff;
+}
+
+.btn-transverse.dark:hover {
+  background-color: var(--ft--color-primary-hover);
+  border-color: var(--ft--color-primary-hover);
+  color: #ffffff;
+}
+
+.btn-transverse.dark:not(:disabled):not(.disabled):not([aria-disabled="true"]):active {
+  background-color: var(--ft--color-primary-active);
+  border-color: var(--ft--color-primary-active);
+  color: #ffffff;
+}
+
+.btn-transverse.dark:focus {
+  background: var(--ft--color-primary-active);
+  border-color: var(--ft--color-primary-active);
+  color: #ffffff;
+}
+
+.btn-transverse.light {
+  background-color: #ffffff;
+  border-color: var(--ft--color-primary);
+  color: var(--ft--color-primary);
+}
+.btn-transverse.light:hover {
+  background-color: #f5f5f8;
+  border-color: var(--ft--color-primary-hover);
+  color: var(--ft--color-primary-hover);
+}
+.btn-transverse.light:not(:disabled):not(.disabled):not([aria-disabled="true"]):active {
+  background-color: #ffffff;
+  border-color: var(--ft--color-primary-active);
+  border-width: 2px;
+  -webkit-box-shadow: 0 1px 4px 0 rgba(0, 0, 0, 0.25) inset;
+  box-shadow: 0 1px 4px 0 rgba(0, 0, 0, 0.25) inset;
+}
+
+.btn-transverse.light:focus {
+  background-color: #f5f5f8;
+  border-color: var(--ft--color-primary-active);
+  color: var(--ft--color-primary-active);
+}

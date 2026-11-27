@@ -1,0 +1,16 @@
+{
+  "module": "FTCharcounterDirective",
+  "variants": [
+    {
+      "name": "Textarea",
+      "html": "<label class=\"form-label\" for=\"message\">Votre message</label><textarea data-demo id=\"message\" class=\"form-control\" data-ft-charcounter maxlength=\"140\"></textarea>",
+      "attributes": {}
+    },
+    {
+      "name": "PresDeLaLimite",
+      "html": "<label class=\"form-label\" for=\"message\">Votre message</label><textarea data-demo id=\"message\" class=\"form-control\" data-ft-charcounter maxlength=\"30\">Un message presque complet.</textarea>",
+      "attributes": {}
+    }
+  ],
+  "events": []
+}

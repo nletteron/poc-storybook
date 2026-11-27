@@ -1,0 +1,8 @@
+@switch (config.example) {
+  @case ("ShadowDom") {
+    <poc-element data-demo [attr.label]="values['label']" label="Bonjour depuis FTElement"></poc-element>
+  }
+  @case ("SansShadowDom") {
+    <poc-light-element data-demo [attr.label]="values['label']"></poc-light-element>
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "module": "FTConnect",
+  "variants": [
+    {
+      "name": "candidat_light",
+      "html": "<ft-connect data-demo></ft-connect>",
+      "attributes": {
+        "espace": "candidat",
+        "mode": "light"
+      },
+      "dark": false
+    },
+    {
+      "name": "candidat_dark",
+      "html": "<ft-connect data-demo></ft-connect>",
+      "attributes": {
+        "espace": "candidat",
+        "mode": "dark"
+      },
+      "dark": true
+    },
+    {
+      "name": "pro_light",
+      "html": "<ft-connect data-demo></ft-connect>",
+      "attributes": {
+        "espace": "pro",
+        "mode": "light"
+      },
+      "dark": false
+    },
+    {
+      "name": "pro_dark",
+      "html": "<ft-connect data-demo></ft-connect>",
+      "attributes": {
+        "espace": "pro",
+        "mode": "dark"
+      },
+      "dark": true
+    }
+  ],
+  "events": []
+}

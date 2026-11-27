@@ -1,0 +1,9 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "Standard" %}
+<ft-dropdown data-demo{% if attributes["label"] is defined and attributes["label"] is not none %} label="{{ attributes["label"] | attributeValue }}"{% endif %}{% if attributes["btnclass"] is defined and attributes["btnclass"] is not none %} btnclass="{{ attributes["btnclass"] | attributeValue }}"{% endif %}><a class="dropdown-item" href="#profil">Mon profil</a><a class="dropdown-item" href="#dossier">Mon dossier</a></ft-dropdown>
+{% elif example == "Primaire" %}
+<ft-dropdown data-demo{% if attributes["label"] is defined and attributes["label"] is not none %} label="{{ attributes["label"] | attributeValue }}"{% endif %}{% if attributes["btnclass"] is defined and attributes["btnclass"] is not none %} btnclass="{{ attributes["btnclass"] | attributeValue }}"{% endif %}><button class="dropdown-item">Télécharger</button><button class="dropdown-item">Imprimer</button></ft-dropdown>
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}

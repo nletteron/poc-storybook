@@ -1,0 +1,11 @@
+@switch (config.example) {
+  @case ("Recherche") {
+    <div class="autocomplete"><label class="form-label" for="ville">Rechercher une ville</label><div class="form-control-wrapper"><input class="form-control autocomplete-input" id="ville" name="ville" type="text" autocomplete="off" placeholder=" " /><ft-autocomplete data-demo [attr.input-id]="values['input-id']" [attr.label-property]="values['label-property']" [attr.debounce]="values['debounce']"></ft-autocomplete></div></div>
+  }
+  @case ("SansResultat") {
+    <div class="autocomplete"><label class="form-label" for="ville">Rechercher une ville</label><div class="form-control-wrapper"><input class="form-control autocomplete-input" id="ville" name="ville" type="text" autocomplete="off" placeholder=" " /><ft-autocomplete data-demo [attr.input-id]="values['input-id']" [attr.label-property]="values['label-property']" [attr.debounce]="values['debounce']"></ft-autocomplete></div></div>
+  }
+  @case ("Erreur") {
+    <div class="autocomplete"><label class="form-label" for="ville">Rechercher une ville</label><div class="form-control-wrapper"><input class="form-control autocomplete-input" id="ville" name="ville" type="text" autocomplete="off" placeholder=" " /><ft-autocomplete data-demo [attr.input-id]="values['input-id']" [attr.label-property]="values['label-property']" [attr.debounce]="values['debounce']"></ft-autocomplete></div></div>
+  }
+}

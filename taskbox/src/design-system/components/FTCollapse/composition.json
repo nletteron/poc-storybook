@@ -1,0 +1,22 @@
+{
+  "module": "FTCollapse",
+  "variants": [
+    {
+      "name": "Ferme",
+      "html": "<ft-collapse data-demo><div slot=\"trigger\"><button class=\"btn btn-secondary\"><span class=\"btn-content\">Afficher les détails</span></button></div><div slot=\"bottom-content\"><p>Informations complémentaires sur votre démarche.</p></div></ft-collapse>",
+      "attributes": {
+        "open": false,
+        "data-alternative-text": "Masquer les détails"
+      }
+    },
+    {
+      "name": "Ouvert",
+      "html": "<ft-collapse data-demo><div slot=\"trigger\"><button class=\"btn btn-secondary\"><span class=\"btn-content\">Afficher les détails</span></button></div><div slot=\"bottom-content\"><p>Informations complémentaires sur votre démarche.</p></div></ft-collapse>",
+      "attributes": {
+        "open": true,
+        "data-alternative-text": "Masquer les détails"
+      }
+    }
+  ],
+  "events": []
+}

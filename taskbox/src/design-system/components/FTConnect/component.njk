@@ -1,0 +1,13 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "candidat_light" %}
+<ft-connect data-demo{% if attributes["espace"] is defined and attributes["espace"] is not none %} espace="{{ attributes["espace"] | attributeValue }}"{% endif %}{% if attributes["mode"] is defined and attributes["mode"] is not none %} mode="{{ attributes["mode"] | attributeValue }}"{% endif %}></ft-connect>
+{% elif example == "candidat_dark" %}
+<ft-connect data-demo{% if attributes["espace"] is defined and attributes["espace"] is not none %} espace="{{ attributes["espace"] | attributeValue }}"{% endif %}{% if attributes["mode"] is defined and attributes["mode"] is not none %} mode="{{ attributes["mode"] | attributeValue }}"{% endif %}></ft-connect>
+{% elif example == "pro_light" %}
+<ft-connect data-demo{% if attributes["espace"] is defined and attributes["espace"] is not none %} espace="{{ attributes["espace"] | attributeValue }}"{% endif %}{% if attributes["mode"] is defined and attributes["mode"] is not none %} mode="{{ attributes["mode"] | attributeValue }}"{% endif %}></ft-connect>
+{% elif example == "pro_dark" %}
+<ft-connect data-demo{% if attributes["espace"] is defined and attributes["espace"] is not none %} espace="{{ attributes["espace"] | attributeValue }}"{% endif %}{% if attributes["mode"] is defined and attributes["mode"] is not none %} mode="{{ attributes["mode"] | attributeValue }}"{% endif %}></ft-connect>
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}

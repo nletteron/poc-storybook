@@ -1,0 +1,38 @@
+{
+  "module": "FTTooltipDirective",
+  "variants": [
+    {
+      "name": "top",
+      "html": "<button data-demo class=\"btn btn-secondary\"><span class=\"btn-content\">Informations</span></button>",
+      "attributes": {
+        "data-ft-tooltip": "Votre conseiller reste disponible pour vous accompagner.",
+        "data-ft-placement": "top"
+      }
+    },
+    {
+      "name": "right",
+      "html": "<button data-demo class=\"btn btn-secondary\"><span class=\"btn-content\">Informations</span></button>",
+      "attributes": {
+        "data-ft-tooltip": "Votre conseiller reste disponible pour vous accompagner.",
+        "data-ft-placement": "right"
+      }
+    },
+    {
+      "name": "bottom",
+      "html": "<button data-demo class=\"btn btn-secondary\"><span class=\"btn-content\">Informations</span></button>",
+      "attributes": {
+        "data-ft-tooltip": "Votre conseiller reste disponible pour vous accompagner.",
+        "data-ft-placement": "bottom"
+      }
+    },
+    {
+      "name": "left",
+      "html": "<button data-demo class=\"btn btn-secondary\"><span class=\"btn-content\">Informations</span></button>",
+      "attributes": {
+        "data-ft-tooltip": "Votre conseiller reste disponible pour vous accompagner.",
+        "data-ft-placement": "left"
+      }
+    }
+  ],
+  "events": []
+}

@@ -1,0 +1,20 @@
+{
+  "module": "FTElement",
+  "variants": [
+    {
+      "name": "ShadowDom",
+      "html": "<poc-element data-demo label=\"Bonjour depuis FTElement\"></poc-element>",
+      "attributes": {
+        "label": "Bonjour depuis FTElement"
+      },
+      "setup": "element"
+    },
+    {
+      "name": "SansShadowDom",
+      "html": "<poc-light-element data-demo></poc-light-element>",
+      "attributes": {},
+      "setup": "light-element"
+    }
+  ],
+  "events": []
+}

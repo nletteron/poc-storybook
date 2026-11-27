@@ -1,0 +1,50 @@
+{
+  "module": "FTSpinner",
+  "variants": [
+    {
+      "name": "xs",
+      "html": "<ft-spinner data-demo></ft-spinner>",
+      "attributes": {
+        "size": "xs",
+        "done": false,
+        "label": "Chargement de votre dossier"
+      }
+    },
+    {
+      "name": "sm",
+      "html": "<ft-spinner data-demo></ft-spinner>",
+      "attributes": {
+        "size": "sm",
+        "done": false,
+        "label": "Chargement de votre dossier"
+      }
+    },
+    {
+      "name": "default",
+      "html": "<ft-spinner data-demo></ft-spinner>",
+      "attributes": {
+        "size": "default",
+        "done": false,
+        "label": "Chargement de votre dossier"
+      }
+    },
+    {
+      "name": "lg",
+      "html": "<ft-spinner data-demo></ft-spinner>",
+      "attributes": {
+        "size": "lg",
+        "done": false,
+        "label": "Chargement de votre dossier"
+      }
+    },
+    {
+      "name": "Termine",
+      "html": "<ft-spinner data-demo></ft-spinner>",
+      "attributes": {
+        "done": true,
+        "label": "Chargement terminé"
+      }
+    }
+  ],
+  "events": []
+}

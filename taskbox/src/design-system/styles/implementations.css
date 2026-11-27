@@ -1,0 +1,38 @@
+.dsft-implementation-page { max-width: 1600px; margin: 0 auto; padding: 32px; color: #17243d; font-family: Marianne, Arial, sans-serif; }
+.sbdocs-wrapper:has(.dsft-implementation-page) { padding: 24px; }
+.sbdocs-content:has(.dsft-implementation-page) { max-width: 1600px; width: 100%; min-width: 0; }
+.dsft-implementation-header h1 { margin: 8px 0 16px; font-size: 36px; line-height: 1.25; font-weight: 700; }
+.dsft-implementation-header p { max-width: 900px; line-height: 1.7; }
+.dsft-eyebrow { color: #536785; font-size: 13px; text-transform: uppercase; letter-spacing: .08em; }
+.dsft-implementation-tabs { margin: 32px 0; border: 1px solid #cbd5e4; border-radius: 10px; overflow: hidden; }
+.dsft-technology-tabs { display: flex; overflow-x: auto; background: #f6f8fb; border-bottom: 1px solid #cbd5e4; }
+.dsft-technology-tabs [role="tab"] { flex: 1 0 auto; padding: 16px 20px; border: 0; border-bottom: 3px solid transparent; background: transparent; color: #53617a; font: inherit; font-weight: 600; cursor: pointer; white-space: nowrap; }
+.dsft-technology-tabs [role="tab"][aria-selected="true"] { border-bottom-color: #183ea7; background: #fff; color: #183ea7; }
+.dsft-technology-tabs [role="tab"]:focus-visible { outline: 2px solid #183ea7; outline-offset: -4px; }
+.dsft-comparison-controls { padding: 20px; margin-bottom: 28px; background: #f2f5fa; border-radius: 8px; }
+.dsft-comparison-controls label { display: block; margin-bottom: 8px; font-weight: 600; }
+.dsft-comparison-controls select { min-width: 240px; max-width: 100%; padding: 10px; border: 1px solid #b1bfd3; border-radius: 4px; background: white; }
+.dsft-comparison-controls details { margin-top: 20px; }
+.dsft-comparison-controls summary { cursor: pointer; }
+.dsft-comparison-controls details label { margin-top: 16px; }
+.dsft-comparison-controls textarea { display: block; box-sizing: border-box; width: 100%; min-height: 100px; margin-bottom: 12px; padding: 12px; font: 14px/1.6 monospace; }
+.dsft-comparison-controls button { padding: 10px 16px; border: 0; border-radius: 5px; background: #173c97; color: white; cursor: pointer; }
+.dsft-framework-card { margin: 0; overflow: hidden; }
+.dsft-framework-card[hidden] { display: none; }
+.dsft-framework-card > header { padding: 18px 24px; background: #f6f8fb; border-bottom: 1px solid #cbd5e4; }
+.dsft-framework-card h2 { margin: 0 0 8px; font-size: 23px; }
+.dsft-framework-card header p { margin: 0; color: #53617a; line-height: 1.6; }
+.dsft-framework-columns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: stretch; }
+.dsft-framework-preview { min-width: 0; border-right: 1px solid #cbd5e4; }
+.dsft-source-files { min-width: 0; max-width: 100%; background: #1d2331; }
+.dsft-source-toolbar { display: flex; gap: 8px; padding: 12px; border-bottom: 1px solid #3b465d; }
+.dsft-source-toolbar select { min-width: 0; flex: 1; padding: 8px; color: #fff; background: #2a3347; border: 1px solid #526179; border-radius: 4px; font: 12px monospace; }
+.dsft-source-toolbar button { padding: 8px 12px; color: #fff; background: #2a3347; border: 1px solid #526179; border-radius: 4px; cursor: pointer; }
+.dsft-source-code { max-height: 600px; overflow: auto; }
+.dsft-source-code pre { margin: 0; padding: 20px; background: #1d2331; border: 0; border-radius: 0; color: #edf2ff; font: 13px/1.6 Consolas, monospace; white-space: pre; tab-size: 2; }
+.dsft-source-code pre code { display: block; background: transparent; border: 0; color: inherit; font: inherit; white-space: inherit; }
+.dsft-shared-composition { margin-top: 40px; }
+.dsft-shared-composition > p { line-height: 1.7; overflow-wrap: anywhere; }
+.dsft-shared-composition > p code { white-space: normal; overflow-wrap: anywhere; word-break: break-word; }
+.dsft-visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 900px) { .dsft-framework-columns { grid-template-columns: minmax(0, 1fr); } .dsft-framework-preview { border-right: 0; border-bottom: 1px solid #cbd5e4; } .dsft-implementation-page { padding: 20px 12px; } .sbdocs-wrapper:has(.dsft-implementation-page) { padding: 12px; } .dsft-technology-tabs [role="tab"] { padding: 14px 8px; font-size: 13px; } }

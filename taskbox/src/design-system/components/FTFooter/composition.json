@@ -1,0 +1,27 @@
+{
+  "module": "FTFooter",
+  "variants": [
+    {
+      "name": "Candidat",
+      "html": "<ft-footer data-demo></ft-footer>",
+      "attributes": {
+        "espace": "candidat"
+      }
+    },
+    {
+      "name": "Professionnel",
+      "html": "<ft-footer data-demo></ft-footer>",
+      "attributes": {
+        "espace": "pro"
+      }
+    },
+    {
+      "name": "Maintenance",
+      "html": "<ft-footer-maintenance data-demo></ft-footer-maintenance>",
+      "attributes": {
+        "espace": "candidat"
+      }
+    }
+  ],
+  "events": []
+}

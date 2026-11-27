@@ -1,0 +1,278 @@
+{
+  "repository": "https://github.com/France-Travail/webco-design-system",
+  "revision": "c4ad1bc34e07afce2d420fd5edc4eef550581758",
+  "license": "MIT",
+  "modules": [
+    {
+      "module": "FTAccessibilityCenter",
+      "package": "ft-accessibility-center",
+      "version": "1.1.0",
+      "tags": [
+        "ft-accessibility-center"
+      ]
+    },
+    {
+      "module": "FTAlert",
+      "package": "ft-alert",
+      "version": "1.8.2",
+      "tags": [
+        "ft-alert"
+      ]
+    },
+    {
+      "module": "FTAutocomplete",
+      "package": "ft-autocomplete",
+      "version": "1.0.4",
+      "tags": [
+        "ft-autocomplete"
+      ]
+    },
+    {
+      "module": "FTAutoloader",
+      "package": "ft-autoloader",
+      "version": "2.18.0",
+      "tags": []
+    },
+    {
+      "module": "FTBooking",
+      "package": "ft-booking",
+      "version": "1.1.2",
+      "tags": [
+        "ft-booking"
+      ]
+    },
+    {
+      "module": "FTBreadcrumb",
+      "package": "ft-breadcrumb",
+      "version": "1.2.0",
+      "tags": [
+        "ft-breadcrumb"
+      ]
+    },
+    {
+      "module": "FTCaptcha",
+      "package": "ft-captcha",
+      "version": "1.9.0",
+      "tags": [
+        "ft-captcha-distant",
+        "ft-captcha"
+      ]
+    },
+    {
+      "module": "FTCardError",
+      "package": "ft-carderror",
+      "version": "1.2.2",
+      "tags": [
+        "ft-carderror"
+      ]
+    },
+    {
+      "module": "FTCharcounterDirective",
+      "package": "ft-charcounter-directive",
+      "version": "1.3.1",
+      "tags": []
+    },
+    {
+      "module": "FTCollapse",
+      "package": "ft-collapse",
+      "version": "1.4.0",
+      "tags": [
+        "ft-collapse"
+      ]
+    },
+    {
+      "module": "FTCollapseDirective",
+      "package": "ft-collapse-directive",
+      "version": "1.3.0",
+      "tags": []
+    },
+    {
+      "module": "FTConnect",
+      "package": "ft-connect",
+      "version": "1.3.1",
+      "tags": [
+        "ft-connect"
+      ]
+    },
+    {
+      "module": "FTDatepicker",
+      "package": "ft-datepicker",
+      "version": "1.7.0",
+      "tags": [
+        "ft-datepicker",
+        "ft-datepicker-dialog"
+      ]
+    },
+    {
+      "module": "FTDialog",
+      "package": "ft-dialog",
+      "version": "1.0.3",
+      "tags": [
+        "ft-dialog"
+      ]
+    },
+    {
+      "module": "FTDirective",
+      "package": "@dsft/ft-directive",
+      "version": "1.1.0",
+      "tags": []
+    },
+    {
+      "module": "FTDropdown",
+      "package": "ft-dropdown",
+      "version": "1.5.0",
+      "tags": [
+        "ft-dropdown"
+      ]
+    },
+    {
+      "module": "FTDropdownDirective",
+      "package": "ft-dropdown-directive",
+      "version": "1.6.0",
+      "tags": []
+    },
+    {
+      "module": "FTElement",
+      "package": "@dsft/ft-element",
+      "version": "2.3.2",
+      "tags": []
+    },
+    {
+      "module": "FTFooter",
+      "package": "ft-footer",
+      "version": "2.0.0",
+      "tags": [
+        "ft-footer-maintenance",
+        "ft-footer"
+      ]
+    },
+    {
+      "module": "FTFooterConseiller",
+      "package": "ft-footer-conseiller",
+      "version": "1.3.3",
+      "tags": [
+        "ft-footer-conseiller"
+      ]
+    },
+    {
+      "module": "FTHeader",
+      "package": "ft-header",
+      "version": "2.0.0",
+      "tags": [
+        "ft-header-agent",
+        "ft-header-maintenance",
+        "ft-header",
+        "ft-header-actions-connexion",
+        "ft-header-actions-notifications",
+        "ft-header-actions-search",
+        "ft-header-actions-user",
+        "ft-header-actions",
+        "ft-header-actualites-thematiques-candidat",
+        "ft-header-actualites-une",
+        "ft-header-actualites-difficultes-pro",
+        "ft-header-actualites-diversite-pro",
+        "ft-header-deconnexion-btn",
+        "ft-header-menu-actualites",
+        "ft-header-menu-services",
+        "ft-header-mobile",
+        "ft-header-mobile-modales",
+        "ft-header-mobile-notifs",
+        "ft-header-notifications",
+        "ft-header-search",
+        "ft-header-services-connecte",
+        "ft-header-subnav-connecte",
+        "ft-header-services",
+        "ft-header-plus-services",
+        "ft-header-related-candidat",
+        "ft-header-related-pro",
+        "ft-header-web",
+        "ft-header-mobile-menu",
+        "ft-header-skiplinks"
+      ]
+    },
+    {
+      "module": "FTMaskDirective",
+      "package": "ft-mask-directive",
+      "version": "1.0.0",
+      "tags": []
+    },
+    {
+      "module": "FTModal",
+      "package": "ft-modal",
+      "version": "1.8.3",
+      "tags": [
+        "ft-modal"
+      ]
+    },
+    {
+      "module": "FTModalSide",
+      "package": "ft-modalside",
+      "version": "1.5.2",
+      "tags": [
+        "ft-modalside"
+      ]
+    },
+    {
+      "module": "FTPagination",
+      "package": "ft-pagination",
+      "version": "1.1.4",
+      "tags": [
+        "ft-pagination"
+      ]
+    },
+    {
+      "module": "FTProgressbar",
+      "package": "ft-progressbar",
+      "version": "1.1.0",
+      "tags": [
+        "ft-progressbar"
+      ]
+    },
+    {
+      "module": "FTSpinner",
+      "package": "ft-spinner",
+      "version": "1.1.0",
+      "tags": [
+        "ft-spinner"
+      ]
+    },
+    {
+      "module": "FTStepper",
+      "package": "ft-stepper",
+      "version": "1.5.1",
+      "tags": [
+        "ft-stepper-edition",
+        "ft-stepper"
+      ]
+    },
+    {
+      "module": "FTTablesort",
+      "package": "ft-tablesort",
+      "version": "1.2.0",
+      "tags": [
+        "ft-tablesort"
+      ]
+    },
+    {
+      "module": "FTTooltipDirective",
+      "package": "ft-tooltip-directive",
+      "version": "1.4.1",
+      "tags": []
+    },
+    {
+      "module": "FTUtils",
+      "package": "@dsft/ft-utils",
+      "version": "1.10.2",
+      "tags": []
+    },
+    {
+      "module": "FTWebreader",
+      "package": "ft-webreader",
+      "version": "1.3.2",
+      "tags": [
+        "ft-webreader"
+      ]
+    }
+  ],
+  "modifications": "Sources intactes. Substitution des variables d’environnement au build ; FTElement v1 adapté pour trois modules. Voir scripts/build-dsft.mjs."
+}

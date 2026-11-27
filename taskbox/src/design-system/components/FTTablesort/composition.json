@@ -1,0 +1,35 @@
+{
+  "module": "FTTablesort",
+  "variants": [
+    {
+      "name": "default",
+      "html": "<table class=\"table\"><caption>Offres à trier</caption><thead><tr><th scope=\"col\"><ft-tablesort data-demo></ft-tablesort></th><th scope=\"col\">Ville</th></tr></thead><tbody><tr><td>Développeur</td><td>Paris</td></tr><tr><td>Comptable</td><td>Lyon</td></tr><tr><td>Architecte</td><td>Lille</td></tr></tbody></table>",
+      "attributes": {
+        "type": "default",
+        "label": "Métier",
+        "direction": "none"
+      }
+    },
+    {
+      "name": "alpha",
+      "html": "<table class=\"table\"><caption>Offres à trier</caption><thead><tr><th scope=\"col\"><ft-tablesort data-demo></ft-tablesort></th><th scope=\"col\">Ville</th></tr></thead><tbody><tr><td>Développeur</td><td>Paris</td></tr><tr><td>Comptable</td><td>Lyon</td></tr><tr><td>Architecte</td><td>Lille</td></tr></tbody></table>",
+      "attributes": {
+        "type": "alpha",
+        "label": "Métier",
+        "direction": "none"
+      }
+    },
+    {
+      "name": "chrono",
+      "html": "<table class=\"table\"><caption>Offres à trier</caption><thead><tr><th scope=\"col\"><ft-tablesort data-demo></ft-tablesort></th><th scope=\"col\">Ville</th></tr></thead><tbody><tr><td>Développeur</td><td>Paris</td></tr><tr><td>Comptable</td><td>Lyon</td></tr><tr><td>Architecte</td><td>Lille</td></tr></tbody></table>",
+      "attributes": {
+        "type": "chrono",
+        "label": "Métier",
+        "direction": "none"
+      }
+    }
+  ],
+  "events": [
+    "ft-tablesort-sort-change"
+  ]
+}

@@ -1,0 +1,11 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "Creneaux" %}
+<ft-booking data-demo{% if attributes["dates"] is defined and attributes["dates"] is not none %} dates="{{ attributes["dates"] | attributeValue }}"{% endif %}{% if attributes["value"] is defined and attributes["value"] is not none %} value="{{ attributes["value"] | attributeValue }}"{% endif %}></ft-booking>
+{% elif example == "Preselection" %}
+<ft-booking data-demo{% if attributes["dates"] is defined and attributes["dates"] is not none %} dates="{{ attributes["dates"] | attributeValue }}"{% endif %}{% if attributes["value"] is defined and attributes["value"] is not none %} value="{{ attributes["value"] | attributeValue }}"{% endif %}></ft-booking>
+{% elif example == "PlusDeDates" %}
+<ft-booking data-demo{% if attributes["dates"] is defined and attributes["dates"] is not none %} dates="{{ attributes["dates"] | attributeValue }}"{% endif %}{% if attributes["value"] is defined and attributes["value"] is not none %} value="{{ attributes["value"] | attributeValue }}"{% endif %}></ft-booking>
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}

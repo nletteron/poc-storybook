@@ -1,0 +1,197 @@
+{
+  "module": "FTBooking",
+  "variants": [
+    {
+      "name": "Creneaux",
+      "html": "<ft-booking data-demo></ft-booking>",
+      "attributes": {
+        "dates": [
+          {
+            "label": "Lundi 30 novembre",
+            "hours": [
+              {
+                "label": "09:00",
+                "data": {
+                  "id": 1
+                }
+              },
+              {
+                "label": "10:30",
+                "data": {
+                  "id": 2
+                }
+              }
+            ]
+          },
+          {
+            "label": "Mardi 1 décembre",
+            "hours": [
+              {
+                "label": "14:00 - 15:00",
+                "data": {
+                  "id": 3
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Preselection",
+      "html": "<ft-booking data-demo></ft-booking>",
+      "attributes": {
+        "dates": [
+          {
+            "label": "Lundi 30 novembre",
+            "hours": [
+              {
+                "label": "09:00",
+                "data": {
+                  "id": 1
+                }
+              },
+              {
+                "label": "10:30",
+                "data": {
+                  "id": 2
+                }
+              }
+            ]
+          },
+          {
+            "label": "Mardi 1 décembre",
+            "hours": [
+              {
+                "label": "14:00 - 15:00",
+                "data": {
+                  "id": 3
+                }
+              }
+            ]
+          }
+        ],
+        "value": "Lundi 30 novembre - 10:30"
+      }
+    },
+    {
+      "name": "PlusDeDates",
+      "html": "<ft-booking data-demo></ft-booking>",
+      "attributes": {
+        "dates": [
+          {
+            "label": "Jour 1",
+            "hours": [
+              {
+                "label": "09:00",
+                "data": 0
+              }
+            ]
+          },
+          {
+            "label": "Jour 2",
+            "hours": [
+              {
+                "label": "09:00",
+                "data": 1
+              }
+            ]
+          },
+          {
+            "label": "Jour 3",
+            "hours": [
+              {
+                "label": "09:00",
+                "data": 2
+              }
+            ]
+          },
+          {
+            "label": "Jour 4",
+            "hours": [
+              {
+                "label": "09:00",
+                "data": 3
+              }
+            ]
+          },
+          {
+            "label": "Jour 5",
+            "hours": [
+              {
+                "label": "09:00",
+                "data": 4
+              }
+            ]
+          },
+          {
+            "label": "Jour 6",
+            "hours": [
+              {
+                "label": "09:00",
+                "data": 5
+              }
+            ]
+          },
+          {
+            "label": "Jour 7",
+            "hours": [
+              {
+                "label": "09:00",
+                "data": 6
+              }
+            ]
+          },
+          {
+            "label": "Jour 8",
+            "hours": [
+              {
+                "label": "09:00",
+                "data": 7
+              }
+            ]
+          },
+          {
+            "label": "Jour 9",
+            "hours": [
+              {
+                "label": "09:00",
+                "data": 8
+              }
+            ]
+          },
+          {
+            "label": "Jour 10",
+            "hours": [
+              {
+                "label": "09:00",
+                "data": 9
+              }
+            ]
+          },
+          {
+            "label": "Jour 11",
+            "hours": [
+              {
+                "label": "09:00",
+                "data": 10
+              }
+            ]
+          },
+          {
+            "label": "Jour 12",
+            "hours": [
+              {
+                "label": "09:00",
+                "data": 11
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "events": [
+    "ft-booking-change"
+  ]
+}

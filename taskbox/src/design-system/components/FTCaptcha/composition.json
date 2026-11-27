@@ -1,0 +1,37 @@
+{
+  "module": "FTCaptcha",
+  "variants": [
+    {
+      "name": "Texte",
+      "html": "<ft-captcha data-demo></ft-captcha><button type=\"button\" class=\"btn btn-primary\" data-action=\"validate\"><span class=\"btn-content\">Vérifier</span></button>",
+      "attributes": {
+        "mode": "text",
+        "length": 5,
+        "timer": 0
+      }
+    },
+    {
+      "name": "Calcul",
+      "html": "<ft-captcha data-demo></ft-captcha><button type=\"button\" class=\"btn btn-primary\" data-action=\"validate\"><span class=\"btn-content\">Vérifier</span></button>",
+      "attributes": {
+        "mode": "calcul",
+        "timer": 0
+      }
+    },
+    {
+      "name": "DistantSimule",
+      "html": "<p class=\"alert alert-info\">Service de challenge simulé dans cette démonstration.</p><ft-captcha-distant data-demo></ft-captcha-distant>",
+      "attributes": {},
+      "setup": "captcha-success"
+    },
+    {
+      "name": "DistantRefuse",
+      "html": "<p class=\"alert alert-info\">Simulation d’un refus du serveur.</p><ft-captcha-distant data-demo></ft-captcha-distant>",
+      "attributes": {},
+      "setup": "captcha-rejected"
+    }
+  ],
+  "events": [
+    "ft-captcha-validation"
+  ]
+}

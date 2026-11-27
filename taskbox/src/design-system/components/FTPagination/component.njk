@@ -1,0 +1,15 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "Standard" %}
+<ft-pagination data-demo{% if attributes["total"] is defined and attributes["total"] is not none %} total="{{ attributes["total"] | attributeValue }}"{% endif %}{% if attributes["current"] is defined and attributes["current"] is not none %} current="{{ attributes["current"] | attributeValue }}"{% endif %}{% if attributes["variant"] is defined and attributes["variant"] is not none %} variant="{{ attributes["variant"] | attributeValue }}"{% endif %}></ft-pagination>
+{% elif example == "Intermediaire" %}
+<ft-pagination data-demo{% if attributes["total"] is defined and attributes["total"] is not none %} total="{{ attributes["total"] | attributeValue }}"{% endif %}{% if attributes["current"] is defined and attributes["current"] is not none %} current="{{ attributes["current"] | attributeValue }}"{% endif %}{% if attributes["variant"] is defined and attributes["variant"] is not none %} variant="{{ attributes["variant"] | attributeValue }}"{% endif %}></ft-pagination>
+{% elif example == "DernierePage" %}
+<ft-pagination data-demo{% if attributes["total"] is defined and attributes["total"] is not none %} total="{{ attributes["total"] | attributeValue }}"{% endif %}{% if attributes["current"] is defined and attributes["current"] is not none %} current="{{ attributes["current"] | attributeValue }}"{% endif %}{% if attributes["variant"] is defined and attributes["variant"] is not none %} variant="{{ attributes["variant"] | attributeValue }}"{% endif %}></ft-pagination>
+{% elif example == "UnePage" %}
+<ft-pagination data-demo{% if attributes["total"] is defined and attributes["total"] is not none %} total="{{ attributes["total"] | attributeValue }}"{% endif %}{% if attributes["current"] is defined and attributes["current"] is not none %} current="{{ attributes["current"] | attributeValue }}"{% endif %}{% if attributes["variant"] is defined and attributes["variant"] is not none %} variant="{{ attributes["variant"] | attributeValue }}"{% endif %}></ft-pagination>
+{% elif example == "Sombre" %}
+<ft-pagination data-demo{% if attributes["total"] is defined and attributes["total"] is not none %} total="{{ attributes["total"] | attributeValue }}"{% endif %}{% if attributes["current"] is defined and attributes["current"] is not none %} current="{{ attributes["current"] | attributeValue }}"{% endif %}{% if attributes["variant"] is defined and attributes["variant"] is not none %} variant="{{ attributes["variant"] | attributeValue }}"{% endif %}></ft-pagination>
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}

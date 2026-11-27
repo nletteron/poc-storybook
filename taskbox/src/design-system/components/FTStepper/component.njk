@@ -1,0 +1,13 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "Bureau" %}
+<ft-stepper data-demo{% if attributes["steps"] is defined and attributes["steps"] is not none %} steps="{{ attributes["steps"] | attributeValue }}"{% endif %}{% if attributes["current-path"] is defined and attributes["current-path"] is not none %} current-path="{{ attributes["current-path"] | attributeValue }}"{% endif %}{% if attributes["version"] is defined and attributes["version"] is not none %} version="{{ attributes["version"] | attributeValue }}"{% endif %}></ft-stepper>
+{% elif example == "Mobile" %}
+<ft-stepper data-demo{% if attributes["steps"] is defined and attributes["steps"] is not none %} steps="{{ attributes["steps"] | attributeValue }}"{% endif %}{% if attributes["current-path"] is defined and attributes["current-path"] is not none %} current-path="{{ attributes["current-path"] | attributeValue }}"{% endif %}{% if attributes["version"] is defined and attributes["version"] is not none %} version="{{ attributes["version"] | attributeValue }}"{% endif %}></ft-stepper>
+{% elif example == "SousEtapes" %}
+<ft-stepper data-demo{% if attributes["steps"] is defined and attributes["steps"] is not none %} steps="{{ attributes["steps"] | attributeValue }}"{% endif %}{% if attributes["current-path"] is defined and attributes["current-path"] is not none %} current-path="{{ attributes["current-path"] | attributeValue }}"{% endif %}{% if attributes["version"] is defined and attributes["version"] is not none %} version="{{ attributes["version"] | attributeValue }}"{% endif %}></ft-stepper>
+{% elif example == "Edition" %}
+<ft-stepper-edition data-demo{% if attributes["steps"] is defined and attributes["steps"] is not none %} steps="{{ attributes["steps"] | attributeValue }}"{% endif %}{% if attributes["current-path"] is defined and attributes["current-path"] is not none %} current-path="{{ attributes["current-path"] | attributeValue }}"{% endif %}{% if attributes["version"] is defined and attributes["version"] is not none %} version="{{ attributes["version"] | attributeValue }}"{% endif %}></ft-stepper-edition>
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}

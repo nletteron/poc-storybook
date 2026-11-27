@@ -1,0 +1,9 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "date" %}
+<label class="form-label" for="masque">Date (JJ/MM/AAAA)</label><input data-demo id="masque" class="form-control" data-ft-mask="date" type="text" inputmode="numeric" />
+{% elif example == "hour" %}
+<label class="form-label" for="masque">Heure (HH:MM)</label><input data-demo id="masque" class="form-control" data-ft-mask="hour" type="text" inputmode="numeric" />
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}

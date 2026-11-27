@@ -1,0 +1,1738 @@
+[
+  {
+    "module": "FTAccessibilityCenter",
+    "group": "Accessibilité",
+    "title": "Centre d’accessibilité",
+    "summary": "Préférences de lecture et de police, intégrées dans une modale.",
+    "tasks": [
+      "Placer le centre dans FTModal.",
+      "Vérifier la lecture, les polices et la persistance des préférences.",
+      "Vérifier validation, annulation et retour du focus."
+    ],
+    "variants": [
+      {
+        "name": "Preferences",
+        "html": "<button type=\"button\" class=\"btn btn-primary\" data-action=\"open\"><span class=\"btn-content\">Préférences d’accessibilité</span></button><ft-modal data-demo><h2 slot=\"title\">Accessibilité</h2><ft-accessibility-center></ft-accessibility-center></ft-modal>",
+        "attributes": {}
+      }
+    ],
+    "note": "Les préférences sont mémorisées sur le domaine local de Storybook. La synthèse vocale dépend des voix du navigateur.",
+    "tags": [
+      "ft-accessibility-center"
+    ],
+    "events": [
+      "ft-modal-accepted",
+      "ft-modal-dismissed"
+    ],
+    "package": "ft-accessibility-center",
+    "version": "1.1.0"
+  },
+  {
+    "module": "FTAlert",
+    "group": "Feedback",
+    "title": "Alerte",
+    "summary": "Messages contextuels avec annonce et fermeture facultative.",
+    "tasks": [
+      "Configurer les quatre niveaux de message.",
+      "Associer la fermeture à un élément de reprise du focus.",
+      "Vérifier l’annonce et l’événement de fermeture."
+    ],
+    "variants": [
+      {
+        "name": "info",
+        "html": "<ft-alert data-demo><p>Votre dossier a été mis à jour.</p></ft-alert>",
+        "attributes": {
+          "version": "info",
+          "notify": false
+        }
+      },
+      {
+        "name": "success",
+        "html": "<ft-alert data-demo><p>Votre dossier a été mis à jour.</p></ft-alert>",
+        "attributes": {
+          "version": "success",
+          "notify": false
+        }
+      },
+      {
+        "name": "warning",
+        "html": "<ft-alert data-demo><p>Votre dossier a été mis à jour.</p></ft-alert>",
+        "attributes": {
+          "version": "warning",
+          "notify": false
+        }
+      },
+      {
+        "name": "error",
+        "html": "<ft-alert data-demo><p>Votre dossier a été mis à jour.</p></ft-alert>",
+        "attributes": {
+          "version": "error",
+          "notify": false
+        }
+      },
+      {
+        "name": "Fermeture",
+        "html": "<button id=\"retour\" class=\"btn btn-secondary\">Reprendre ma démarche</button><ft-alert data-demo><p>Votre demande est enregistrée.</p></ft-alert>",
+        "attributes": {
+          "version": "success",
+          "nextfocus": "retour"
+        }
+      }
+    ],
+    "tags": [
+      "ft-alert"
+    ],
+    "events": [
+      "ft-alert-close"
+    ],
+    "package": "ft-alert",
+    "version": "1.8.2"
+  },
+  {
+    "module": "FTAutocomplete",
+    "group": "Formulaires",
+    "title": "Autocomplétion",
+    "summary": "Suggestions associées à un champ, avec callback de recherche.",
+    "tasks": [
+      "Associer input-id au champ étiqueté.",
+      "Brancher searchCallback sur les données du projet.",
+      "Vérifier les résultats vides, les erreurs et la sélection au clavier."
+    ],
+    "variants": [
+      {
+        "name": "Recherche",
+        "html": "<div class=\"autocomplete\"><label class=\"form-label\" for=\"ville\">Rechercher une ville</label><div class=\"form-control-wrapper\"><input class=\"form-control autocomplete-input\" id=\"ville\" name=\"ville\" type=\"text\" autocomplete=\"off\" placeholder=\" \" /><ft-autocomplete data-demo></ft-autocomplete></div></div>",
+        "attributes": {
+          "input-id": "ville",
+          "label-property": "label",
+          "debounce": 100
+        },
+        "setup": "Recherche"
+      },
+      {
+        "name": "SansResultat",
+        "html": "<div class=\"autocomplete\"><label class=\"form-label\" for=\"ville\">Rechercher une ville</label><div class=\"form-control-wrapper\"><input class=\"form-control autocomplete-input\" id=\"ville\" name=\"ville\" type=\"text\" autocomplete=\"off\" placeholder=\" \" /><ft-autocomplete data-demo></ft-autocomplete></div></div>",
+        "attributes": {
+          "input-id": "ville",
+          "label-property": "label",
+          "debounce": 100
+        },
+        "setup": "SansResultat"
+      },
+      {
+        "name": "Erreur",
+        "html": "<div class=\"autocomplete\"><label class=\"form-label\" for=\"ville\">Rechercher une ville</label><div class=\"form-control-wrapper\"><input class=\"form-control autocomplete-input\" id=\"ville\" name=\"ville\" type=\"text\" autocomplete=\"off\" placeholder=\" \" /><ft-autocomplete data-demo></ft-autocomplete></div></div>",
+        "attributes": {
+          "input-id": "ville",
+          "label-property": "label",
+          "debounce": 100
+        },
+        "setup": "Erreur"
+      }
+    ],
+    "tags": [
+      "ft-autocomplete"
+    ],
+    "events": [
+      "ft-autocomplete-change"
+    ],
+    "package": "ft-autocomplete",
+    "version": "1.0.4"
+  },
+  {
+    "module": "FTAutoloader",
+    "group": "Infrastructure",
+    "title": "Chargement automatique",
+    "summary": "Découverte des balises et directives par observation du DOM.",
+    "tasks": [
+      "Compiler le chargeur officiel et configurer ses URL.",
+      "Vérifier la découverte après insertion dynamique.",
+      "Choisir entre chargement explicite et chargement à la demande."
+    ],
+    "variants": [
+      {
+        "name": "Decouverte",
+        "html": "<p>Insérer un composant pour vérifier la découverte du DOM.</p><button type=\"button\" class=\"btn btn-primary\" data-action=\"add-spinner\"><span class=\"btn-content\">Ajouter un spinner</span></button><div id=\"dynamic-components\"></div><output id=\"loader-state\"></output>",
+        "attributes": {},
+        "setup": "autoloader"
+      }
+    ],
+    "note": "Le bundle local préenregistre les composants. Cette story exécute le vrai chargeur et son observer ; elle ne mesure pas un téléchargement différé depuis le CDN.",
+    "tags": [],
+    "events": [],
+    "package": "ft-autoloader",
+    "version": "2.18.0"
+  },
+  {
+    "module": "FTBooking",
+    "group": "Formulaires",
+    "title": "Réservation de rendez-vous",
+    "summary": "Choix d’une date et d’un créneau dans une liste structurée.",
+    "tasks": [
+      "Renseigner dates avec des jours contenant au moins un créneau.",
+      "Brancher la sélection et la remise à zéro.",
+      "Vérifier les panneaux et l’affichage de dates supplémentaires."
+    ],
+    "variants": [
+      {
+        "name": "Creneaux",
+        "html": "<ft-booking data-demo></ft-booking>",
+        "attributes": {
+          "dates": [
+            {
+              "label": "Lundi 30 novembre",
+              "hours": [
+                {
+                  "label": "09:00",
+                  "data": {
+                    "id": 1
+                  }
+                },
+                {
+                  "label": "10:30",
+                  "data": {
+                    "id": 2
+                  }
+                }
+              ]
+            },
+            {
+              "label": "Mardi 1 décembre",
+              "hours": [
+                {
+                  "label": "14:00 - 15:00",
+                  "data": {
+                    "id": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "Preselection",
+        "html": "<ft-booking data-demo></ft-booking>",
+        "attributes": {
+          "dates": [
+            {
+              "label": "Lundi 30 novembre",
+              "hours": [
+                {
+                  "label": "09:00",
+                  "data": {
+                    "id": 1
+                  }
+                },
+                {
+                  "label": "10:30",
+                  "data": {
+                    "id": 2
+                  }
+                }
+              ]
+            },
+            {
+              "label": "Mardi 1 décembre",
+              "hours": [
+                {
+                  "label": "14:00 - 15:00",
+                  "data": {
+                    "id": 3
+                  }
+                }
+              ]
+            }
+          ],
+          "value": "Lundi 30 novembre - 10:30"
+        }
+      },
+      {
+        "name": "PlusDeDates",
+        "html": "<ft-booking data-demo></ft-booking>",
+        "attributes": {
+          "dates": [
+            {
+              "label": "Jour 1",
+              "hours": [
+                {
+                  "label": "09:00",
+                  "data": 0
+                }
+              ]
+            },
+            {
+              "label": "Jour 2",
+              "hours": [
+                {
+                  "label": "09:00",
+                  "data": 1
+                }
+              ]
+            },
+            {
+              "label": "Jour 3",
+              "hours": [
+                {
+                  "label": "09:00",
+                  "data": 2
+                }
+              ]
+            },
+            {
+              "label": "Jour 4",
+              "hours": [
+                {
+                  "label": "09:00",
+                  "data": 3
+                }
+              ]
+            },
+            {
+              "label": "Jour 5",
+              "hours": [
+                {
+                  "label": "09:00",
+                  "data": 4
+                }
+              ]
+            },
+            {
+              "label": "Jour 6",
+              "hours": [
+                {
+                  "label": "09:00",
+                  "data": 5
+                }
+              ]
+            },
+            {
+              "label": "Jour 7",
+              "hours": [
+                {
+                  "label": "09:00",
+                  "data": 6
+                }
+              ]
+            },
+            {
+              "label": "Jour 8",
+              "hours": [
+                {
+                  "label": "09:00",
+                  "data": 7
+                }
+              ]
+            },
+            {
+              "label": "Jour 9",
+              "hours": [
+                {
+                  "label": "09:00",
+                  "data": 8
+                }
+              ]
+            },
+            {
+              "label": "Jour 10",
+              "hours": [
+                {
+                  "label": "09:00",
+                  "data": 9
+                }
+              ]
+            },
+            {
+              "label": "Jour 11",
+              "hours": [
+                {
+                  "label": "09:00",
+                  "data": 10
+                }
+              ]
+            },
+            {
+              "label": "Jour 12",
+              "hours": [
+                {
+                  "label": "09:00",
+                  "data": 11
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "tags": [
+      "ft-booking"
+    ],
+    "events": [
+      "ft-booking-change"
+    ],
+    "package": "ft-booking",
+    "version": "1.1.2"
+  },
+  {
+    "module": "FTBreadcrumb",
+    "group": "Navigation",
+    "title": "Fil d’Ariane",
+    "summary": "Hiérarchie de navigation avec adaptation à la largeur disponible.",
+    "tasks": [
+      "Renseigner les liens et la page courante sans href.",
+      "Vérifier le repli sur mobile.",
+      "Vérifier l’intitulé de navigation accessible."
+    ],
+    "variants": [
+      {
+        "name": "Standard",
+        "html": "<ft-breadcrumb data-demo></ft-breadcrumb>",
+        "attributes": {
+          "links": [
+            {
+              "label": "Accueil",
+              "href": "#accueil"
+            },
+            {
+              "label": "Mes démarches",
+              "href": "#demarches"
+            },
+            {
+              "label": "Mon dossier"
+            }
+          ]
+        }
+      },
+      {
+        "name": "CheminLong",
+        "html": "<ft-breadcrumb data-demo></ft-breadcrumb>",
+        "attributes": {
+          "links": [
+            {
+              "label": "Accueil",
+              "href": "#accueil"
+            },
+            {
+              "label": "Mes démarches",
+              "href": "#demarches"
+            },
+            {
+              "label": "Mes candidatures",
+              "href": "#candidatures"
+            },
+            {
+              "label": "Pièces justificatives"
+            }
+          ]
+        }
+      }
+    ],
+    "tags": [
+      "ft-breadcrumb"
+    ],
+    "events": [],
+    "package": "ft-breadcrumb",
+    "version": "1.2.0"
+  },
+  {
+    "module": "FTCaptcha",
+    "group": "Formulaires",
+    "title": "Captcha",
+    "summary": "Captcha local textuel ou calcul et variante distante à challenge.",
+    "tasks": [
+      "Configurer le mode local et le délai minimal.",
+      "Traiter ft-captcha-validation dans le formulaire.",
+      "Brancher le challenge distant sur un serveur autorisé et vérifier les échecs."
+    ],
+    "variants": [
+      {
+        "name": "Texte",
+        "html": "<ft-captcha data-demo></ft-captcha><button type=\"button\" class=\"btn btn-primary\" data-action=\"validate\"><span class=\"btn-content\">Vérifier</span></button>",
+        "attributes": {
+          "mode": "text",
+          "length": 5,
+          "timer": 0
+        }
+      },
+      {
+        "name": "Calcul",
+        "html": "<ft-captcha data-demo></ft-captcha><button type=\"button\" class=\"btn btn-primary\" data-action=\"validate\"><span class=\"btn-content\">Vérifier</span></button>",
+        "attributes": {
+          "mode": "calcul",
+          "timer": 0
+        }
+      },
+      {
+        "name": "DistantSimule",
+        "html": "<p class=\"alert alert-info\">Service de challenge simulé dans cette démonstration.</p><ft-captcha-distant data-demo></ft-captcha-distant>",
+        "attributes": {},
+        "setup": "captcha-success"
+      },
+      {
+        "name": "DistantRefuse",
+        "html": "<p class=\"alert alert-info\">Simulation d’un refus du serveur.</p><ft-captcha-distant data-demo></ft-captcha-distant>",
+        "attributes": {},
+        "setup": "captcha-rejected"
+      }
+    ],
+    "note": "Les stories distantes remplacent uniquement le transport et le calcul du challenge par une fixture ; elles n’apportent aucune protection antirobot réelle.",
+    "tags": [
+      "ft-captcha-distant",
+      "ft-captcha"
+    ],
+    "events": [
+      "ft-captcha-validation"
+    ],
+    "package": "ft-captcha",
+    "version": "1.9.0"
+  },
+  {
+    "module": "FTCardError",
+    "group": "Feedback",
+    "title": "Page d’erreur",
+    "summary": "Présentation des erreurs 403, 404 et 503.",
+    "tasks": [
+      "Choisir le code et le lien de retour.",
+      "Vérifier illustration, titre et action.",
+      "Conserver l’adaptateur FTElement v1 tant que la source utilise cette API."
+    ],
+    "variants": [
+      {
+        "name": "Erreur404",
+        "html": "<ft-carderror data-demo></ft-carderror>",
+        "attributes": {
+          "code": "404",
+          "home-url": "#accueil"
+        }
+      },
+      {
+        "name": "Erreur403",
+        "html": "<ft-carderror data-demo></ft-carderror>",
+        "attributes": {
+          "code": "403",
+          "home-url": "#accueil"
+        }
+      },
+      {
+        "name": "Erreur503",
+        "html": "<ft-carderror data-demo></ft-carderror>",
+        "attributes": {
+          "code": "503",
+          "home-url": "#accueil"
+        }
+      }
+    ],
+    "tags": [
+      "ft-carderror"
+    ],
+    "events": [],
+    "package": "ft-carderror",
+    "version": "1.2.2"
+  },
+  {
+    "module": "FTCharcounterDirective",
+    "group": "Directives",
+    "title": "Compteur de caractères",
+    "summary": "Compteur visible et annonces de seuil sur un champ limité.",
+    "tasks": [
+      "Associer id, label et maxlength au champ.",
+      "Activer data-ft-charcounter.",
+      "Vérifier saisie, collage, seuil et limite."
+    ],
+    "variants": [
+      {
+        "name": "Textarea",
+        "html": "<label class=\"form-label\" for=\"message\">Votre message</label><textarea data-demo id=\"message\" class=\"form-control\" data-ft-charcounter maxlength=\"140\"></textarea>",
+        "attributes": {}
+      },
+      {
+        "name": "PresDeLaLimite",
+        "html": "<label class=\"form-label\" for=\"message\">Votre message</label><textarea data-demo id=\"message\" class=\"form-control\" data-ft-charcounter maxlength=\"30\">Un message presque complet.</textarea>",
+        "attributes": {}
+      }
+    ],
+    "tags": [],
+    "events": [],
+    "package": "ft-charcounter-directive",
+    "version": "1.3.1"
+  },
+  {
+    "module": "FTCollapse",
+    "group": "Navigation",
+    "title": "Déplier un contenu",
+    "summary": "Web Component historique de contenu dépliable.",
+    "tasks": [
+      "Fournir les slots trigger et bottom-content.",
+      "Configurer le texte alternatif et l’état initial.",
+      "Vérifier l’animation et le clavier."
+    ],
+    "variants": [
+      {
+        "name": "Ferme",
+        "html": "<ft-collapse data-demo><div slot=\"trigger\"><button class=\"btn btn-secondary\"><span class=\"btn-content\">Afficher les détails</span></button></div><div slot=\"bottom-content\"><p>Informations complémentaires sur votre démarche.</p></div></ft-collapse>",
+        "attributes": {
+          "open": false,
+          "data-alternative-text": "Masquer les détails"
+        }
+      },
+      {
+        "name": "Ouvert",
+        "html": "<ft-collapse data-demo><div slot=\"trigger\"><button class=\"btn btn-secondary\"><span class=\"btn-content\">Afficher les détails</span></button></div><div slot=\"bottom-content\"><p>Informations complémentaires sur votre démarche.</p></div></ft-collapse>",
+        "attributes": {
+          "open": true,
+          "data-alternative-text": "Masquer les détails"
+        }
+      }
+    ],
+    "tags": [
+      "ft-collapse"
+    ],
+    "events": [],
+    "package": "ft-collapse",
+    "version": "1.4.0"
+  },
+  {
+    "module": "FTCollapseDirective",
+    "group": "Directives",
+    "title": "Déplier par directive",
+    "summary": "Déclencheur associé à un panneau par son identifiant.",
+    "tasks": [
+      "Lier data-ft-collapse à un panneau unique.",
+      "Vérifier aria-expanded et aria-controls.",
+      "Vérifier les groupes et le texte alternatif."
+    ],
+    "variants": [
+      {
+        "name": "Standard",
+        "html": "<button data-demo class=\"btn btn-secondary\" data-ft-collapse=\"details\"><span class=\"btn-content\">Détails</span></button><div id=\"details\"><p>Votre conseiller vous accompagne.</p></div>",
+        "attributes": {}
+      },
+      {
+        "name": "TexteAlternatif",
+        "html": "<button data-demo class=\"btn btn-secondary\" data-ft-collapse=\"details\" data-ft-collapse-alternative-txt=\"Masquer\"><span class=\"btn-content\">Afficher</span></button><div id=\"details\"><p>Liste des pièces à fournir.</p></div>",
+        "attributes": {}
+      }
+    ],
+    "tags": [],
+    "events": [],
+    "package": "ft-collapse-directive",
+    "version": "1.3.0"
+  },
+  {
+    "module": "FTConnect",
+    "group": "Formulaires",
+    "title": "Connexion France Travail",
+    "summary": "Bouton de connexion dans les espaces candidat et professionnel.",
+    "tasks": [
+      "Choisir espace et contraste.",
+      "Raccorder l’événement à l’authentification de l’application.",
+      "Vérifier le libellé accessible et les logos."
+    ],
+    "variants": [
+      {
+        "name": "candidat_light",
+        "html": "<ft-connect data-demo></ft-connect>",
+        "attributes": {
+          "espace": "candidat",
+          "mode": "light"
+        },
+        "dark": false
+      },
+      {
+        "name": "candidat_dark",
+        "html": "<ft-connect data-demo></ft-connect>",
+        "attributes": {
+          "espace": "candidat",
+          "mode": "dark"
+        },
+        "dark": true
+      },
+      {
+        "name": "pro_light",
+        "html": "<ft-connect data-demo></ft-connect>",
+        "attributes": {
+          "espace": "pro",
+          "mode": "light"
+        },
+        "dark": false
+      },
+      {
+        "name": "pro_dark",
+        "html": "<ft-connect data-demo></ft-connect>",
+        "attributes": {
+          "espace": "pro",
+          "mode": "dark"
+        },
+        "dark": true
+      }
+    ],
+    "tags": [
+      "ft-connect"
+    ],
+    "events": [],
+    "package": "ft-connect",
+    "version": "1.3.1"
+  },
+  {
+    "module": "FTDatepicker",
+    "group": "Formulaires",
+    "title": "Sélecteur de date",
+    "summary": "Saisie masquée et calendrier accessible officiel.",
+    "tasks": [
+      "Fournir les slots label, label-append et error.",
+      "Configurer les états requis, lecture seule, désactivé et invalide.",
+      "Traiter les événements et vérifier le calendrier au clavier."
+    ],
+    "variants": [
+      {
+        "name": "Standard",
+        "html": "<ft-datepicker data-demo><span slot=\"label\">Date du rendez-vous</span></ft-datepicker>",
+        "attributes": {
+          "value": "",
+          "required": false,
+          "disabled": false,
+          "readonly": false,
+          "valid": true
+        }
+      },
+      {
+        "name": "Renseigne",
+        "html": "<ft-datepicker data-demo><span slot=\"label\">Date du rendez-vous</span></ft-datepicker>",
+        "attributes": {
+          "value": "30/11/2026"
+        }
+      },
+      {
+        "name": "Obligatoire",
+        "html": "<ft-datepicker data-demo><span slot=\"label\">Date du rendez-vous</span><span slot=\"label-append\">Obligatoire</span></ft-datepicker>",
+        "attributes": {
+          "required": true
+        }
+      },
+      {
+        "name": "Invalide",
+        "html": "<ft-datepicker data-demo><span slot=\"label\">Date du rendez-vous</span><span slot=\"error\">Saisissez une date valide.</span></ft-datepicker>",
+        "attributes": {
+          "value": "32/13/2026",
+          "valid": false
+        }
+      },
+      {
+        "name": "Desactive",
+        "html": "<ft-datepicker data-demo><span slot=\"label\">Date du rendez-vous</span></ft-datepicker>",
+        "attributes": {
+          "disabled": true
+        }
+      },
+      {
+        "name": "LectureSeule",
+        "html": "<ft-datepicker data-demo><span slot=\"label\">Date du rendez-vous</span></ft-datepicker>",
+        "attributes": {
+          "value": "30/11/2026",
+          "readonly": true
+        }
+      },
+      {
+        "name": "DialogueCalendrier",
+        "html": "<ft-datepicker data-demo><span slot=\"label\">Date du rendez-vous</span></ft-datepicker>",
+        "attributes": {},
+        "setup": "calendar-open",
+        "note": "Calendrier interne ft-datepicker-dialog ouvert dans son FTDatepicker parent."
+      }
+    ],
+    "tags": [
+      "ft-datepicker",
+      "ft-datepicker-dialog"
+    ],
+    "events": [
+      "ft-datepicker-input-change",
+      "ft-datepicker-input-complete"
+    ],
+    "package": "ft-datepicker",
+    "version": "1.7.0"
+  },
+  {
+    "module": "FTDialog",
+    "group": "Fenêtres",
+    "title": "Dialogue",
+    "summary": "Dialogue natif au centre ou en volet latéral.",
+    "tasks": [
+      "Fournir un titre et le contenu des slots.",
+      "Raccorder les méthodes open et close.",
+      "Vérifier le focus, Échap et le backdrop statique."
+    ],
+    "variants": [
+      {
+        "name": "Centre",
+        "html": "<button type=\"button\" class=\"btn btn-primary\" data-action=\"open\"><span class=\"btn-content\">Ouvrir la fenêtre</span></button><ft-dialog data-demo><h2 slot=\"title\">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-dialog>",
+        "attributes": {
+          "type": "center",
+          "static-backdrop": false
+        }
+      },
+      {
+        "name": "Lateral",
+        "html": "<button type=\"button\" class=\"btn btn-primary\" data-action=\"open\"><span class=\"btn-content\">Ouvrir la fenêtre</span></button><ft-dialog data-demo><h2 slot=\"title\">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-dialog>",
+        "attributes": {
+          "type": "side"
+        }
+      },
+      {
+        "name": "FondStatique",
+        "html": "<button type=\"button\" class=\"btn btn-primary\" data-action=\"open\"><span class=\"btn-content\">Ouvrir la fenêtre</span></button><ft-dialog data-demo><h2 slot=\"title\">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-dialog>",
+        "attributes": {
+          "type": "center",
+          "static-backdrop": true
+        }
+      }
+    ],
+    "tags": [
+      "ft-dialog"
+    ],
+    "events": [
+      "ft-dialog-show",
+      "ft-dialog-shown",
+      "ft-dialog-hide",
+      "ft-dialog-hidden",
+      "ft-dialog-dismissed",
+      "ft-dialog-accepted"
+    ],
+    "package": "ft-dialog",
+    "version": "1.0.3"
+  },
+  {
+    "module": "FTDirective",
+    "group": "Infrastructure",
+    "title": "Base des directives",
+    "summary": "Classe abstraite et gestionnaire de découverte des directives.",
+    "tasks": [
+      "Créer une classe héritant de FTDirective.",
+      "Définir son manager et son attribut data.",
+      "Vérifier l’initialisation unique après insertion dynamique."
+    ],
+    "variants": [
+      {
+        "name": "DirectivePersonnalisee",
+        "html": "<button class=\"btn btn-secondary\" data-demo data-poc-toggle><span class=\"btn-content\">Activer</span></button><p id=\"directive-result\">Inactif</p>",
+        "attributes": {},
+        "setup": "directive"
+      }
+    ],
+    "tags": [],
+    "events": [],
+    "package": "@dsft/ft-directive",
+    "version": "1.1.0"
+  },
+  {
+    "module": "FTDropdown",
+    "group": "Navigation",
+    "title": "Menu déroulant",
+    "summary": "Web Component historique avec bouton et contenu projeté.",
+    "tasks": [
+      "Définir le label et btnclass.",
+      "Fournir les liens dans le contenu.",
+      "Vérifier l’ouverture, Échap et le clic extérieur."
+    ],
+    "variants": [
+      {
+        "name": "Standard",
+        "html": "<ft-dropdown data-demo><a class=\"dropdown-item\" href=\"#profil\">Mon profil</a><a class=\"dropdown-item\" href=\"#dossier\">Mon dossier</a></ft-dropdown>",
+        "attributes": {
+          "label": "Mon espace",
+          "btnclass": "btn-secondary"
+        }
+      },
+      {
+        "name": "Primaire",
+        "html": "<ft-dropdown data-demo><button class=\"dropdown-item\">Télécharger</button><button class=\"dropdown-item\">Imprimer</button></ft-dropdown>",
+        "attributes": {
+          "label": "Actions",
+          "btnclass": "btn-primary"
+        }
+      }
+    ],
+    "tags": [
+      "ft-dropdown"
+    ],
+    "events": [
+      "ft-dropdown-close",
+      "ft-dropdown-show"
+    ],
+    "package": "ft-dropdown",
+    "version": "1.5.0"
+  },
+  {
+    "module": "FTDropdownDirective",
+    "group": "Directives",
+    "title": "Menu par directive",
+    "summary": "Menu positionné à partir d’un déclencheur et de son contenu.",
+    "tasks": [
+      "Relier data-ft-dropdown à la zone du menu.",
+      "Appliquer les classes dropdown-menu et dropdown-item.",
+      "Vérifier le positionnement, Échap et le clic extérieur."
+    ],
+    "variants": [
+      {
+        "name": "Actions",
+        "html": "<div class=\"dropdown\"><button class=\"btn btn-secondary\" data-demo data-ft-dropdown=\"actions\"><span class=\"btn-content\">Actions</span></button><div id=\"actions\" class=\"dropdown-menu\"><button class=\"dropdown-item\">Télécharger</button><button class=\"dropdown-item\">Imprimer</button></div></div>",
+        "attributes": {}
+      }
+    ],
+    "tags": [],
+    "events": [
+      "ft-dropdown-show",
+      "ft-dropdown-close"
+    ],
+    "package": "ft-dropdown-directive",
+    "version": "1.6.0"
+  },
+  {
+    "module": "FTElement",
+    "group": "Infrastructure",
+    "title": "Base des composants",
+    "summary": "Base du Shadow DOM, chargement des styles et attributs observés.",
+    "tasks": [
+      "Hériter de FTElement avec un HTMLTemplateElement.",
+      "Implémenter l’initialisation, les attributs et le nettoyage.",
+      "Vérifier la configuration avant et après connexion."
+    ],
+    "variants": [
+      {
+        "name": "ShadowDom",
+        "html": "<poc-element data-demo label=\"Bonjour depuis FTElement\"></poc-element>",
+        "attributes": {
+          "label": "Bonjour depuis FTElement"
+        },
+        "setup": "element"
+      },
+      {
+        "name": "SansShadowDom",
+        "html": "<poc-light-element data-demo></poc-light-element>",
+        "attributes": {},
+        "setup": "light-element"
+      }
+    ],
+    "tags": [],
+    "events": [],
+    "package": "@dsft/ft-element",
+    "version": "2.3.2"
+  },
+  {
+    "module": "FTFooter",
+    "group": "Structure",
+    "title": "Pied de page",
+    "summary": "Pied de page candidat, professionnel et maintenance.",
+    "tasks": [
+      "Choisir l’espace.",
+      "Vérifier les liens et les groupes dépliables sur mobile.",
+      "Vérifier la variante maintenance."
+    ],
+    "variants": [
+      {
+        "name": "Candidat",
+        "html": "<ft-footer data-demo></ft-footer>",
+        "attributes": {
+          "espace": "candidat"
+        }
+      },
+      {
+        "name": "Professionnel",
+        "html": "<ft-footer data-demo></ft-footer>",
+        "attributes": {
+          "espace": "pro"
+        }
+      },
+      {
+        "name": "Maintenance",
+        "html": "<ft-footer-maintenance data-demo></ft-footer-maintenance>",
+        "attributes": {
+          "espace": "candidat"
+        }
+      }
+    ],
+    "height": 1050,
+    "tags": [
+      "ft-footer-maintenance",
+      "ft-footer"
+    ],
+    "events": [],
+    "package": "ft-footer",
+    "version": "2.0.0"
+  },
+  {
+    "module": "FTFooterConseiller",
+    "group": "Structure",
+    "title": "Pied de page conseiller",
+    "summary": "Identité de l’application et liens complémentaires.",
+    "tasks": [
+      "Configurer src, name et links.",
+      "Vérifier les liens dans le modèle officiel.",
+      "Vérifier l’affichage étroit."
+    ],
+    "variants": [
+      {
+        "name": "Application",
+        "html": "<ft-footer-conseiller data-demo></ft-footer-conseiller>",
+        "attributes": {
+          "src": "./dsft/studio/logos/marque/Logo_France_Travail_RVB_Horizontal_Coul_Positif.svg",
+          "name": "Mon application",
+          "links": [
+            {
+              "label": "Aide",
+              "href": "#aide"
+            },
+            {
+              "label": "Accessibilité",
+              "href": "#accessibilite"
+            }
+          ]
+        }
+      }
+    ],
+    "tags": [
+      "ft-footer-conseiller"
+    ],
+    "events": [
+      "ft-footer-conseiller-contrast"
+    ],
+    "package": "ft-footer-conseiller",
+    "version": "1.3.3"
+  },
+  {
+    "module": "FTHeader",
+    "group": "Structure",
+    "title": "En-têtes",
+    "summary": "En-têtes France Travail, génériques web, agent et maintenance.",
+    "tasks": [
+      "Configurer espace, connexion, identité et notifications.",
+      "Fournir config aux en-têtes génériques.",
+      "Vérifier sous-menus, recherche, mobile et liens d’évitement."
+    ],
+    "variants": [
+      {
+        "name": "Candidat",
+        "html": "<ft-header data-demo></ft-header>",
+        "attributes": {
+          "espace": "candidat",
+          "connecte": false
+        }
+      },
+      {
+        "name": "Professionnel",
+        "html": "<ft-header data-demo></ft-header>",
+        "attributes": {
+          "espace": "pro",
+          "connecte": false
+        }
+      },
+      {
+        "name": "Connecte",
+        "html": "<ft-header data-demo></ft-header>",
+        "attributes": {
+          "espace": "candidat",
+          "connecte": true,
+          "utilisateur": "Camille Martin",
+          "notifications": 3
+        }
+      },
+      {
+        "name": "Web",
+        "html": "<ft-header-web data-demo></ft-header-web>",
+        "attributes": {
+          "config": {
+            "logo": {
+              "marianne": true,
+              "href": "#accueil",
+              "title": "Mon application",
+              "src": "./dsft/studio/logos/marque/Logo_France_Travail_RVB_Horizontal_Coul_Positif.svg",
+              "width": "120",
+              "height": "60",
+              "isApplication": true,
+              "description": "Espace de travail"
+            },
+            "menu": [
+              {
+                "content": "Accueil",
+                "href": "#accueil",
+                "current": true
+              },
+              {
+                "content": "Mes démarches",
+                "href": "#demarches"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "name": "Agent",
+        "html": "<ft-header-agent data-demo></ft-header-agent>",
+        "attributes": {
+          "config": {
+            "logo": {
+              "marianne": true,
+              "href": "#accueil",
+              "title": "Mon application",
+              "src": "./dsft/studio/logos/marque/Logo_France_Travail_RVB_Horizontal_Coul_Positif.svg",
+              "width": "120",
+              "height": "60",
+              "isApplication": true,
+              "description": "Espace de travail"
+            },
+            "menu": [
+              {
+                "content": "Accueil",
+                "href": "#accueil",
+                "current": true
+              },
+              {
+                "content": "Mes démarches",
+                "href": "#demarches"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "name": "Maintenance",
+        "html": "<ft-header-maintenance data-demo></ft-header-maintenance>",
+        "attributes": {
+          "espace": "candidat",
+          "connecte": false
+        }
+      }
+    ],
+    "height": 800,
+    "note": "Les sous-composants internes sont enregistrés et exercés par les en-têtes. Les liens métier externes sont neutralisés dans les démonstrations.",
+    "tags": [
+      "ft-header-agent",
+      "ft-header-maintenance",
+      "ft-header",
+      "ft-header-actions-connexion",
+      "ft-header-actions-notifications",
+      "ft-header-actions-search",
+      "ft-header-actions-user",
+      "ft-header-actions",
+      "ft-header-actualites-thematiques-candidat",
+      "ft-header-actualites-une",
+      "ft-header-actualites-difficultes-pro",
+      "ft-header-actualites-diversite-pro",
+      "ft-header-deconnexion-btn",
+      "ft-header-menu-actualites",
+      "ft-header-menu-services",
+      "ft-header-mobile",
+      "ft-header-mobile-modales",
+      "ft-header-mobile-notifs",
+      "ft-header-notifications",
+      "ft-header-search",
+      "ft-header-services-connecte",
+      "ft-header-subnav-connecte",
+      "ft-header-services",
+      "ft-header-plus-services",
+      "ft-header-related-candidat",
+      "ft-header-related-pro",
+      "ft-header-web",
+      "ft-header-mobile-menu",
+      "ft-header-skiplinks"
+    ],
+    "events": [
+      "ft-header-skiplink",
+      "ft-modal-accepted",
+      "ft-modal-hidden",
+      "ft-header-alert-click"
+    ],
+    "package": "ft-header",
+    "version": "2.0.0"
+  },
+  {
+    "module": "FTMaskDirective",
+    "group": "Directives",
+    "title": "Masque de saisie",
+    "summary": "Formatage des dates et heures pendant la saisie et le collage.",
+    "tasks": [
+      "Choisir le masque date ou hour.",
+      "Fournir label et indication de format.",
+      "Vérifier collage, suppression et déplacement du curseur."
+    ],
+    "variants": [
+      {
+        "name": "date",
+        "html": "<label class=\"form-label\" for=\"masque\">Date (JJ/MM/AAAA)</label><input data-demo id=\"masque\" class=\"form-control\" data-ft-mask=\"date\" type=\"text\" inputmode=\"numeric\" />",
+        "attributes": {}
+      },
+      {
+        "name": "hour",
+        "html": "<label class=\"form-label\" for=\"masque\">Heure (HH:MM)</label><input data-demo id=\"masque\" class=\"form-control\" data-ft-mask=\"hour\" type=\"text\" inputmode=\"numeric\" />",
+        "attributes": {}
+      }
+    ],
+    "tags": [],
+    "events": [],
+    "package": "ft-mask-directive",
+    "version": "1.0.0"
+  },
+  {
+    "module": "FTModal",
+    "group": "Fenêtres",
+    "title": "Modale",
+    "summary": "Modale avec boutons de validation et de fermeture configurables.",
+    "tasks": [
+      "Fournir le titre et la configuration des boutons.",
+      "Vérifier les tailles et le fond statique.",
+      "Traiter validation, annulation et retour du focus."
+    ],
+    "variants": [
+      {
+        "name": "default",
+        "html": "<button type=\"button\" class=\"btn btn-primary\" data-action=\"open\"><span class=\"btn-content\">Ouvrir la fenêtre</span></button><ft-modal data-demo><h2 slot=\"title\">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-modal>",
+        "attributes": {
+          "size": "default",
+          "configuration": {
+            "acceptBtnTxt": "Confirmer",
+            "closeBtnTxt": "Annuler"
+          }
+        }
+      },
+      {
+        "name": "sm",
+        "html": "<button type=\"button\" class=\"btn btn-primary\" data-action=\"open\"><span class=\"btn-content\">Ouvrir la fenêtre</span></button><ft-modal data-demo><h2 slot=\"title\">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-modal>",
+        "attributes": {
+          "size": "sm",
+          "configuration": {
+            "acceptBtnTxt": "Confirmer",
+            "closeBtnTxt": "Annuler"
+          }
+        }
+      },
+      {
+        "name": "lg",
+        "html": "<button type=\"button\" class=\"btn btn-primary\" data-action=\"open\"><span class=\"btn-content\">Ouvrir la fenêtre</span></button><ft-modal data-demo><h2 slot=\"title\">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-modal>",
+        "attributes": {
+          "size": "lg",
+          "configuration": {
+            "acceptBtnTxt": "Confirmer",
+            "closeBtnTxt": "Annuler"
+          }
+        }
+      },
+      {
+        "name": "xl",
+        "html": "<button type=\"button\" class=\"btn btn-primary\" data-action=\"open\"><span class=\"btn-content\">Ouvrir la fenêtre</span></button><ft-modal data-demo><h2 slot=\"title\">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-modal>",
+        "attributes": {
+          "size": "xl",
+          "configuration": {
+            "acceptBtnTxt": "Confirmer",
+            "closeBtnTxt": "Annuler"
+          }
+        }
+      }
+    ],
+    "tags": [
+      "ft-modal"
+    ],
+    "events": [
+      "ft-modal-show",
+      "ft-modal-shown",
+      "ft-modal-hide",
+      "ft-modal-hide-prevented",
+      "ft-modal-hidden",
+      "ft-modal-dismissed",
+      "ft-modal-dismissed-prevented",
+      "ft-modal-accepted",
+      "ft-modal-accepted-prevented"
+    ],
+    "package": "ft-modal",
+    "version": "1.8.3"
+  },
+  {
+    "module": "FTModalSide",
+    "group": "Fenêtres",
+    "title": "Volet latéral",
+    "summary": "Volet avec en-tête, contenu et pied de page.",
+    "tasks": [
+      "Renseigner label et slots.",
+      "Raccorder show et hide.",
+      "Vérifier fermeture et focus."
+    ],
+    "variants": [
+      {
+        "name": "Standard",
+        "html": "<button type=\"button\" class=\"btn btn-primary\" data-action=\"open\"><span class=\"btn-content\">Ouvrir la fenêtre</span></button><ft-modalside data-demo><h2 slot=\"title\">Confirmer votre choix</h2><p>Les informations de votre dossier sont prêtes à être enregistrées.</p></ft-modalside>",
+        "attributes": {
+          "label": "Détails du dossier"
+        }
+      },
+      {
+        "name": "AvecPied",
+        "html": "<button type=\"button\" class=\"btn btn-primary\" data-action=\"open\"><span class=\"btn-content\">Ouvrir le volet</span></button><ft-modalside data-demo><p>Filtres de recherche</p><button slot=\"footer\" class=\"btn btn-primary\" data-action=\"close\">Appliquer</button></ft-modalside>",
+        "attributes": {
+          "label": "Filtres"
+        }
+      }
+    ],
+    "tags": [
+      "ft-modalside"
+    ],
+    "events": [
+      "ft-modal-show",
+      "ft-modal-shown",
+      "ft-modal-hide",
+      "ft-modal-hide-prevented",
+      "ft-modal-hidden",
+      "ft-modal-dismissed",
+      "ft-modal-dismissed-prevented",
+      "ft-modal-accepted",
+      "ft-modal-accepted-prevented"
+    ],
+    "package": "ft-modalside",
+    "version": "1.5.2"
+  },
+  {
+    "module": "FTPagination",
+    "group": "Navigation",
+    "title": "Pagination",
+    "summary": "Choix de la page courante et navigation précédente/suivante.",
+    "tasks": [
+      "Renseigner total, current et variant.",
+      "Mettre à jour les résultats à la réception de l’événement.",
+      "Vérifier première, dernière page et grand total."
+    ],
+    "variants": [
+      {
+        "name": "Standard",
+        "html": "<ft-pagination data-demo></ft-pagination>",
+        "attributes": {
+          "total": 10,
+          "current": 1,
+          "variant": "light"
+        }
+      },
+      {
+        "name": "Intermediaire",
+        "html": "<ft-pagination data-demo></ft-pagination>",
+        "attributes": {
+          "total": 25,
+          "current": 12,
+          "variant": "light"
+        }
+      },
+      {
+        "name": "DernierePage",
+        "html": "<ft-pagination data-demo></ft-pagination>",
+        "attributes": {
+          "total": 10,
+          "current": 10,
+          "variant": "light"
+        }
+      },
+      {
+        "name": "UnePage",
+        "html": "<ft-pagination data-demo></ft-pagination>",
+        "attributes": {
+          "total": 1,
+          "current": 1,
+          "variant": "light"
+        }
+      },
+      {
+        "name": "Sombre",
+        "html": "<ft-pagination data-demo></ft-pagination>",
+        "attributes": {
+          "total": 10,
+          "current": 3,
+          "variant": "dark"
+        },
+        "dark": true
+      }
+    ],
+    "tags": [
+      "ft-pagination"
+    ],
+    "events": [
+      "ft-pagination-page-change"
+    ],
+    "package": "ft-pagination",
+    "version": "1.1.4"
+  },
+  {
+    "module": "FTProgressbar",
+    "group": "Feedback",
+    "title": "Barre de progression",
+    "summary": "Progression bornée de 0 à 100 avec libellé.",
+    "tasks": [
+      "Configurer percent et le contenu projeté.",
+      "Vérifier les bornes et aria-valuenow.",
+      "Conserver la compatibilité FTElement v1."
+    ],
+    "variants": [
+      {
+        "name": "Progression0",
+        "html": "<ft-progressbar data-demo>Complétude de votre profil</ft-progressbar>",
+        "attributes": {
+          "percent": 0
+        }
+      },
+      {
+        "name": "Progression45",
+        "html": "<ft-progressbar data-demo>Complétude de votre profil</ft-progressbar>",
+        "attributes": {
+          "percent": 45
+        }
+      },
+      {
+        "name": "Progression100",
+        "html": "<ft-progressbar data-demo>Complétude de votre profil</ft-progressbar>",
+        "attributes": {
+          "percent": 100
+        }
+      }
+    ],
+    "tags": [
+      "ft-progressbar"
+    ],
+    "events": [],
+    "package": "ft-progressbar",
+    "version": "1.1.0"
+  },
+  {
+    "module": "FTSpinner",
+    "group": "Feedback",
+    "title": "Chargement",
+    "summary": "Indicateur de chargement avec taille et état terminé.",
+    "tasks": [
+      "Fournir un libellé utile aux technologies d’assistance.",
+      "Définir taille et état done.",
+      "Vérifier le passage du chargement à terminé."
+    ],
+    "variants": [
+      {
+        "name": "xs",
+        "html": "<ft-spinner data-demo></ft-spinner>",
+        "attributes": {
+          "size": "xs",
+          "done": false,
+          "label": "Chargement de votre dossier"
+        }
+      },
+      {
+        "name": "sm",
+        "html": "<ft-spinner data-demo></ft-spinner>",
+        "attributes": {
+          "size": "sm",
+          "done": false,
+          "label": "Chargement de votre dossier"
+        }
+      },
+      {
+        "name": "default",
+        "html": "<ft-spinner data-demo></ft-spinner>",
+        "attributes": {
+          "size": "default",
+          "done": false,
+          "label": "Chargement de votre dossier"
+        }
+      },
+      {
+        "name": "lg",
+        "html": "<ft-spinner data-demo></ft-spinner>",
+        "attributes": {
+          "size": "lg",
+          "done": false,
+          "label": "Chargement de votre dossier"
+        }
+      },
+      {
+        "name": "Termine",
+        "html": "<ft-spinner data-demo></ft-spinner>",
+        "attributes": {
+          "done": true,
+          "label": "Chargement terminé"
+        }
+      }
+    ],
+    "tags": [
+      "ft-spinner"
+    ],
+    "events": [],
+    "package": "ft-spinner",
+    "version": "1.1.0"
+  },
+  {
+    "module": "FTStepper",
+    "group": "Navigation",
+    "title": "Étapes",
+    "summary": "Parcours à étapes, version mobile et édition.",
+    "tasks": [
+      "Construire steps et current-path.",
+      "Raccorder les changements d’étape au routeur du projet.",
+      "Vérifier sous-étapes et mode édition."
+    ],
+    "variants": [
+      {
+        "name": "Bureau",
+        "html": "<ft-stepper data-demo></ft-stepper>",
+        "attributes": {
+          "steps": [
+            {
+              "label": "Informations",
+              "path": "informations",
+              "substepAsPages": true
+            },
+            {
+              "label": "Documents",
+              "path": "documents",
+              "substepAsPages": true
+            },
+            {
+              "label": "Confirmation",
+              "path": "confirmation",
+              "substepAsPages": true
+            }
+          ],
+          "current-path": "documents",
+          "version": "desktop"
+        }
+      },
+      {
+        "name": "Mobile",
+        "html": "<ft-stepper data-demo></ft-stepper>",
+        "attributes": {
+          "steps": [
+            {
+              "label": "Informations",
+              "path": "informations",
+              "substepAsPages": true
+            },
+            {
+              "label": "Documents",
+              "path": "documents",
+              "substepAsPages": true
+            },
+            {
+              "label": "Confirmation",
+              "path": "confirmation",
+              "substepAsPages": true
+            }
+          ],
+          "current-path": "documents",
+          "version": "mobile"
+        }
+      },
+      {
+        "name": "SousEtapes",
+        "html": "<ft-stepper data-demo></ft-stepper>",
+        "attributes": {
+          "steps": [
+            {
+              "label": "Informations",
+              "path": "informations",
+              "substepAsPages": true,
+              "subSteps": [
+                {
+                  "label": "Identité",
+                  "path": "identite"
+                },
+                {
+                  "label": "Coordonnées",
+                  "path": "coordonnees"
+                }
+              ]
+            },
+            {
+              "label": "Documents",
+              "path": "documents",
+              "substepAsPages": true
+            },
+            {
+              "label": "Confirmation",
+              "path": "confirmation",
+              "substepAsPages": true
+            }
+          ],
+          "current-path": "coordonnees",
+          "version": "desktop"
+        }
+      },
+      {
+        "name": "Edition",
+        "html": "<ft-stepper-edition data-demo></ft-stepper-edition>",
+        "attributes": {
+          "steps": [
+            {
+              "label": "Informations",
+              "path": "informations",
+              "substepAsPages": true
+            },
+            {
+              "label": "Documents",
+              "path": "documents",
+              "substepAsPages": true
+            },
+            {
+              "label": "Confirmation",
+              "path": "confirmation",
+              "substepAsPages": true
+            }
+          ],
+          "current-path": "documents",
+          "version": "desktop"
+        }
+      }
+    ],
+    "tags": [
+      "ft-stepper-edition",
+      "ft-stepper"
+    ],
+    "events": [],
+    "package": "ft-stepper",
+    "version": "1.5.1"
+  },
+  {
+    "module": "FTTablesort",
+    "group": "Données",
+    "title": "Tri de tableau",
+    "summary": "Bouton de tri avec type et direction accessibles.",
+    "tasks": [
+      "Placer le composant dans un th de tableau.",
+      "Raccorder l’événement au tri des données.",
+      "Vérifier directions, type alpha et type chrono."
+    ],
+    "variants": [
+      {
+        "name": "default",
+        "html": "<table class=\"table\"><caption>Offres à trier</caption><thead><tr><th scope=\"col\"><ft-tablesort data-demo></ft-tablesort></th><th scope=\"col\">Ville</th></tr></thead><tbody><tr><td>Développeur</td><td>Paris</td></tr><tr><td>Comptable</td><td>Lyon</td></tr><tr><td>Architecte</td><td>Lille</td></tr></tbody></table>",
+        "attributes": {
+          "type": "default",
+          "label": "Métier",
+          "direction": "none"
+        }
+      },
+      {
+        "name": "alpha",
+        "html": "<table class=\"table\"><caption>Offres à trier</caption><thead><tr><th scope=\"col\"><ft-tablesort data-demo></ft-tablesort></th><th scope=\"col\">Ville</th></tr></thead><tbody><tr><td>Développeur</td><td>Paris</td></tr><tr><td>Comptable</td><td>Lyon</td></tr><tr><td>Architecte</td><td>Lille</td></tr></tbody></table>",
+        "attributes": {
+          "type": "alpha",
+          "label": "Métier",
+          "direction": "none"
+        }
+      },
+      {
+        "name": "chrono",
+        "html": "<table class=\"table\"><caption>Offres à trier</caption><thead><tr><th scope=\"col\"><ft-tablesort data-demo></ft-tablesort></th><th scope=\"col\">Ville</th></tr></thead><tbody><tr><td>Développeur</td><td>Paris</td></tr><tr><td>Comptable</td><td>Lyon</td></tr><tr><td>Architecte</td><td>Lille</td></tr></tbody></table>",
+        "attributes": {
+          "type": "chrono",
+          "label": "Métier",
+          "direction": "none"
+        }
+      }
+    ],
+    "tags": [
+      "ft-tablesort"
+    ],
+    "events": [
+      "ft-tablesort-sort-change"
+    ],
+    "package": "ft-tablesort",
+    "version": "1.2.0"
+  },
+  {
+    "module": "FTTooltipDirective",
+    "group": "Directives",
+    "title": "Infobulle",
+    "summary": "Aide contextuelle positionnée au survol et au focus.",
+    "tasks": [
+      "Fournir data-ft-tooltip et data-ft-placement.",
+      "Vérifier focus, survol et fermeture Échap.",
+      "Réserver le contenu aux informations complémentaires."
+    ],
+    "variants": [
+      {
+        "name": "top",
+        "html": "<button data-demo class=\"btn btn-secondary\"><span class=\"btn-content\">Informations</span></button>",
+        "attributes": {
+          "data-ft-tooltip": "Votre conseiller reste disponible pour vous accompagner.",
+          "data-ft-placement": "top"
+        }
+      },
+      {
+        "name": "right",
+        "html": "<button data-demo class=\"btn btn-secondary\"><span class=\"btn-content\">Informations</span></button>",
+        "attributes": {
+          "data-ft-tooltip": "Votre conseiller reste disponible pour vous accompagner.",
+          "data-ft-placement": "right"
+        }
+      },
+      {
+        "name": "bottom",
+        "html": "<button data-demo class=\"btn btn-secondary\"><span class=\"btn-content\">Informations</span></button>",
+        "attributes": {
+          "data-ft-tooltip": "Votre conseiller reste disponible pour vous accompagner.",
+          "data-ft-placement": "bottom"
+        }
+      },
+      {
+        "name": "left",
+        "html": "<button data-demo class=\"btn btn-secondary\"><span class=\"btn-content\">Informations</span></button>",
+        "attributes": {
+          "data-ft-tooltip": "Votre conseiller reste disponible pour vous accompagner.",
+          "data-ft-placement": "left"
+        }
+      }
+    ],
+    "tags": [],
+    "events": [],
+    "package": "ft-tooltip-directive",
+    "version": "1.4.1"
+  },
+  {
+    "module": "FTUtils",
+    "group": "Infrastructure",
+    "title": "Utilitaires",
+    "summary": "Fonctions communes de conversion, identifiants et recherche du DOM.",
+    "tasks": [
+      "Importer les fonctions nécessaires.",
+      "Vérifier les valeurs converties et les fallbacks.",
+      "Utiliser les fonctions de recherche adaptées au Shadow DOM."
+    ],
+    "variants": [
+      {
+        "name": "Conversions",
+        "html": "<label for=\"boolean-value\" class=\"form-label\">Valeur booléenne</label><select id=\"boolean-value\" class=\"form-control\"><option>true</option><option>false</option></select><pre id=\"utils-result\"></pre>",
+        "attributes": {},
+        "setup": "utils"
+      }
+    ],
+    "tags": [],
+    "events": [],
+    "package": "@dsft/ft-utils",
+    "version": "1.10.2"
+  },
+  {
+    "module": "FTWebreader",
+    "group": "Accessibilité",
+    "title": "Lecture vocale",
+    "summary": "Barre de lecture utilisant la synthèse vocale du navigateur.",
+    "tasks": [
+      "Définir le texte à lire dans le contenu de la page.",
+      "Vérifier lecture, arrêt, vitesse et navigation.",
+      "Tester avec les voix disponibles sur les navigateurs cibles."
+    ],
+    "variants": [
+      {
+        "name": "Lecture",
+        "html": "<main id=\"main\" data-ft-webreader><h1>Bienvenue dans votre espace</h1><p>Retrouvez vos démarches et préparez votre prochain rendez-vous avec France Travail.</p></main><ft-webreader data-demo></ft-webreader>",
+        "attributes": {}
+      }
+    ],
+    "height": 600,
+    "note": "L’audio nécessite une action de l’utilisateur et une voix installée dans le navigateur.",
+    "tags": [
+      "ft-webreader"
+    ],
+    "events": [
+      "ft-webreader-speech-ended"
+    ],
+    "package": "ft-webreader",
+    "version": "1.3.2"
+  }
+]

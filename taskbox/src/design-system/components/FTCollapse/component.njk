@@ -1,0 +1,9 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "Ferme" %}
+<ft-collapse data-demo{% if attributes["open"] is defined and attributes["open"] is not none and attributes["open"] != false %} open="{{ attributes["open"] | attributeValue }}"{% endif %}{% if attributes["data-alternative-text"] is defined and attributes["data-alternative-text"] is not none %} data-alternative-text="{{ attributes["data-alternative-text"] | attributeValue }}"{% endif %}><div slot="trigger"><button class="btn btn-secondary"><span class="btn-content">Afficher les détails</span></button></div><div slot="bottom-content"><p>Informations complémentaires sur votre démarche.</p></div></ft-collapse>
+{% elif example == "Ouvert" %}
+<ft-collapse data-demo{% if attributes["open"] is defined and attributes["open"] is not none and attributes["open"] != false %} open="{{ attributes["open"] | attributeValue }}"{% endif %}{% if attributes["data-alternative-text"] is defined and attributes["data-alternative-text"] is not none %} data-alternative-text="{{ attributes["data-alternative-text"] | attributeValue }}"{% endif %}><div slot="trigger"><button class="btn btn-secondary"><span class="btn-content">Afficher les détails</span></button></div><div slot="bottom-content"><p>Informations complémentaires sur votre démarche.</p></div></ft-collapse>
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}

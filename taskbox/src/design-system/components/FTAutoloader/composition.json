@@ -1,0 +1,12 @@
+{
+  "module": "FTAutoloader",
+  "variants": [
+    {
+      "name": "Decouverte",
+      "html": "<p>Insérer un composant pour vérifier la découverte du DOM.</p><button type=\"button\" class=\"btn btn-primary\" data-action=\"add-spinner\"><span class=\"btn-content\">Ajouter un spinner</span></button><div id=\"dynamic-components\"></div><output id=\"loader-state\"></output>",
+      "attributes": {},
+      "setup": "autoloader"
+    }
+  ],
+  "events": []
+}

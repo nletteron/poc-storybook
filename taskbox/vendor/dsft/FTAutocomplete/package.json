@@ -1,0 +1,31 @@
+{
+  "name": "ft-autocomplete",
+  "version": "1.0.4",
+  "author": "designsystem@francetravail.fr",
+  "license": "MIT",
+  "main": "dist/ft-autocomplete.js",
+  "types": "types/ft-autocomplete.d.ts",
+  "files": [
+    "dist/",
+    "types/"
+  ],
+  "scripts": {
+    "build": "node build.js --entryFile=ft-autocomplete.ts",
+    "build:prod": "node build.js --entryFile=ft-autocomplete.ts --prod",
+    "build:types": "tsc src/ft-autocomplete.ts --declaration --declarationDir ./types --emitDeclarationOnly --skipLibCheck --target es2022 --moduleResolution bundler",
+    "test": "vitest --environment=happy-dom --coverage",
+    "test:ci": "vitest run --environment=happy-dom"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^4.0.0",
+    "esbuild": "0.23.1",
+    "esbuild-minify-templates": "^0.11.0",
+    "happy-dom": "^17.1.8",
+    "prettier": "3.4.2",
+    "vitest": "^4.0.0"
+  },
+  "dependencies": {
+    "@dsft/ft-element": "^2.0.0",
+    "@dsft/ft-utils": "^1.0.0"
+  }
+}

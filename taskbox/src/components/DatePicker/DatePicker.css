@@ -1,0 +1,20 @@
+.datepicker label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.datepicker input {
+    padding: 12px;
+    border: 1px solid #999;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.datepicker input:focus {
+    outline: 2px solid #0055cc;
+}
+
+.datepicker input:disabled {
+    background-color: #eeeeee;
+    cursor: not-allowed;
+}

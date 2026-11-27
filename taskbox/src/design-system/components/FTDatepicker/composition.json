@@ -1,0 +1,64 @@
+{
+  "module": "FTDatepicker",
+  "variants": [
+    {
+      "name": "Standard",
+      "html": "<ft-datepicker data-demo><span slot=\"label\">Date du rendez-vous</span></ft-datepicker>",
+      "attributes": {
+        "value": "",
+        "required": false,
+        "disabled": false,
+        "readonly": false,
+        "valid": true
+      }
+    },
+    {
+      "name": "Renseigne",
+      "html": "<ft-datepicker data-demo><span slot=\"label\">Date du rendez-vous</span></ft-datepicker>",
+      "attributes": {
+        "value": "30/11/2026"
+      }
+    },
+    {
+      "name": "Obligatoire",
+      "html": "<ft-datepicker data-demo><span slot=\"label\">Date du rendez-vous</span><span slot=\"label-append\">Obligatoire</span></ft-datepicker>",
+      "attributes": {
+        "required": true
+      }
+    },
+    {
+      "name": "Invalide",
+      "html": "<ft-datepicker data-demo><span slot=\"label\">Date du rendez-vous</span><span slot=\"error\">Saisissez une date valide.</span></ft-datepicker>",
+      "attributes": {
+        "value": "32/13/2026",
+        "valid": false
+      }
+    },
+    {
+      "name": "Desactive",
+      "html": "<ft-datepicker data-demo><span slot=\"label\">Date du rendez-vous</span></ft-datepicker>",
+      "attributes": {
+        "disabled": true
+      }
+    },
+    {
+      "name": "LectureSeule",
+      "html": "<ft-datepicker data-demo><span slot=\"label\">Date du rendez-vous</span></ft-datepicker>",
+      "attributes": {
+        "value": "30/11/2026",
+        "readonly": true
+      }
+    },
+    {
+      "name": "DialogueCalendrier",
+      "html": "<ft-datepicker data-demo><span slot=\"label\">Date du rendez-vous</span></ft-datepicker>",
+      "attributes": {},
+      "setup": "calendar-open",
+      "note": "Calendrier interne ft-datepicker-dialog ouvert dans son FTDatepicker parent."
+    }
+  ],
+  "events": [
+    "ft-datepicker-input-change",
+    "ft-datepicker-input-complete"
+  ]
+}

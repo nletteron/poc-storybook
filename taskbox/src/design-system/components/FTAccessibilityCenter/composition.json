@@ -1,0 +1,14 @@
+{
+  "module": "FTAccessibilityCenter",
+  "variants": [
+    {
+      "name": "Preferences",
+      "html": "<button type=\"button\" class=\"btn btn-primary\" data-action=\"open\"><span class=\"btn-content\">Préférences d’accessibilité</span></button><ft-modal data-demo><h2 slot=\"title\">Accessibilité</h2><ft-accessibility-center></ft-accessibility-center></ft-modal>",
+      "attributes": {}
+    }
+  ],
+  "events": [
+    "ft-modal-accepted",
+    "ft-modal-dismissed"
+  ]
+}

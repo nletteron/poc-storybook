@@ -1,0 +1,13 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "Texte" %}
+<ft-captcha data-demo{% if attributes["mode"] is defined and attributes["mode"] is not none %} mode="{{ attributes["mode"] | attributeValue }}"{% endif %}{% if attributes["length"] is defined and attributes["length"] is not none %} length="{{ attributes["length"] | attributeValue }}"{% endif %}{% if attributes["timer"] is defined and attributes["timer"] is not none %} timer="{{ attributes["timer"] | attributeValue }}"{% endif %}></ft-captcha><button type="button" class="btn btn-primary" data-action="validate"><span class="btn-content">Vérifier</span></button>
+{% elif example == "Calcul" %}
+<ft-captcha data-demo{% if attributes["mode"] is defined and attributes["mode"] is not none %} mode="{{ attributes["mode"] | attributeValue }}"{% endif %}{% if attributes["length"] is defined and attributes["length"] is not none %} length="{{ attributes["length"] | attributeValue }}"{% endif %}{% if attributes["timer"] is defined and attributes["timer"] is not none %} timer="{{ attributes["timer"] | attributeValue }}"{% endif %}></ft-captcha><button type="button" class="btn btn-primary" data-action="validate"><span class="btn-content">Vérifier</span></button>
+{% elif example == "DistantSimule" %}
+<p class="alert alert-info">Service de challenge simulé dans cette démonstration.</p><ft-captcha-distant data-demo{% if attributes["mode"] is defined and attributes["mode"] is not none %} mode="{{ attributes["mode"] | attributeValue }}"{% endif %}{% if attributes["length"] is defined and attributes["length"] is not none %} length="{{ attributes["length"] | attributeValue }}"{% endif %}{% if attributes["timer"] is defined and attributes["timer"] is not none %} timer="{{ attributes["timer"] | attributeValue }}"{% endif %}></ft-captcha-distant>
+{% elif example == "DistantRefuse" %}
+<p class="alert alert-info">Simulation d’un refus du serveur.</p><ft-captcha-distant data-demo{% if attributes["mode"] is defined and attributes["mode"] is not none %} mode="{{ attributes["mode"] | attributeValue }}"{% endif %}{% if attributes["length"] is defined and attributes["length"] is not none %} length="{{ attributes["length"] | attributeValue }}"{% endif %}{% if attributes["timer"] is defined and attributes["timer"] is not none %} timer="{{ attributes["timer"] | attributeValue }}"{% endif %}></ft-captcha-distant>
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}

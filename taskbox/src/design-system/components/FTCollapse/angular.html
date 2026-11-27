@@ -1,0 +1,8 @@
+@switch (config.example) {
+  @case ("Ferme") {
+    <ft-collapse data-demo [attr.open]="values['open']" [attr.data-alternative-text]="values['data-alternative-text']"><div slot="trigger"><button class="btn btn-secondary"><span class="btn-content">Afficher les détails</span></button></div><div slot="bottom-content"><p>Informations complémentaires sur votre démarche.</p></div></ft-collapse>
+  }
+  @case ("Ouvert") {
+    <ft-collapse data-demo [attr.open]="values['open']" [attr.data-alternative-text]="values['data-alternative-text']"><div slot="trigger"><button class="btn btn-secondary"><span class="btn-content">Afficher les détails</span></button></div><div slot="bottom-content"><p>Informations complémentaires sur votre démarche.</p></div></ft-collapse>
+  }
+}

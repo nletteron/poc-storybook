@@ -1,0 +1,14 @@
+{
+  "module": "FTDropdownDirective",
+  "variants": [
+    {
+      "name": "Actions",
+      "html": "<div class=\"dropdown\"><button class=\"btn btn-secondary\" data-demo data-ft-dropdown=\"actions\"><span class=\"btn-content\">Actions</span></button><div id=\"actions\" class=\"dropdown-menu\"><button class=\"dropdown-item\">Télécharger</button><button class=\"dropdown-item\">Imprimer</button></div></div>",
+      "attributes": {}
+    }
+  ],
+  "events": [
+    "ft-dropdown-show",
+    "ft-dropdown-close"
+  ]
+}

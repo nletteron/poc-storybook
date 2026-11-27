@@ -1,0 +1,7 @@
+.git
+.idea
+.upstream
+**/node_modules
+**/storybook-static
+**/dist
+**/test-results

@@ -1,0 +1,20 @@
+@switch (config.example) {
+  @case ("Candidat") {
+    <ft-header data-demo [attr.espace]="values['espace']" [attr.connecte]="values['connecte']" [attr.utilisateur]="values['utilisateur']" [attr.notifications]="values['notifications']" [attr.config]="values['config']"></ft-header>
+  }
+  @case ("Professionnel") {
+    <ft-header data-demo [attr.espace]="values['espace']" [attr.connecte]="values['connecte']" [attr.utilisateur]="values['utilisateur']" [attr.notifications]="values['notifications']" [attr.config]="values['config']"></ft-header>
+  }
+  @case ("Connecte") {
+    <ft-header data-demo [attr.espace]="values['espace']" [attr.connecte]="values['connecte']" [attr.utilisateur]="values['utilisateur']" [attr.notifications]="values['notifications']" [attr.config]="values['config']"></ft-header>
+  }
+  @case ("Web") {
+    <ft-header-web data-demo [attr.espace]="values['espace']" [attr.connecte]="values['connecte']" [attr.utilisateur]="values['utilisateur']" [attr.notifications]="values['notifications']" [attr.config]="values['config']"></ft-header-web>
+  }
+  @case ("Agent") {
+    <ft-header-agent data-demo [attr.espace]="values['espace']" [attr.connecte]="values['connecte']" [attr.utilisateur]="values['utilisateur']" [attr.notifications]="values['notifications']" [attr.config]="values['config']"></ft-header-agent>
+  }
+  @case ("Maintenance") {
+    <ft-header-maintenance data-demo [attr.espace]="values['espace']" [attr.connecte]="values['connecte']" [attr.utilisateur]="values['utilisateur']" [attr.notifications]="values['notifications']" [attr.config]="values['config']"></ft-header-maintenance>
+  }
+}

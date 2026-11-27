@@ -1,0 +1,15 @@
+{# Generated; HTML escapes remain enabled. Import render() to reuse this macro. #}
+{% macro render(example, attributes) %}
+{% if example == "info" %}
+<ft-alert data-demo{% if attributes["version"] is defined and attributes["version"] is not none %} version="{{ attributes["version"] | attributeValue }}"{% endif %}{% if attributes["notify"] is defined and attributes["notify"] is not none %} notify="{{ attributes["notify"] | attributeValue }}"{% endif %}{% if attributes["nextfocus"] is defined and attributes["nextfocus"] is not none %} nextfocus="{{ attributes["nextfocus"] | attributeValue }}"{% endif %}><p>Votre dossier a été mis à jour.</p></ft-alert>
+{% elif example == "success" %}
+<ft-alert data-demo{% if attributes["version"] is defined and attributes["version"] is not none %} version="{{ attributes["version"] | attributeValue }}"{% endif %}{% if attributes["notify"] is defined and attributes["notify"] is not none %} notify="{{ attributes["notify"] | attributeValue }}"{% endif %}{% if attributes["nextfocus"] is defined and attributes["nextfocus"] is not none %} nextfocus="{{ attributes["nextfocus"] | attributeValue }}"{% endif %}><p>Votre dossier a été mis à jour.</p></ft-alert>
+{% elif example == "warning" %}
+<ft-alert data-demo{% if attributes["version"] is defined and attributes["version"] is not none %} version="{{ attributes["version"] | attributeValue }}"{% endif %}{% if attributes["notify"] is defined and attributes["notify"] is not none %} notify="{{ attributes["notify"] | attributeValue }}"{% endif %}{% if attributes["nextfocus"] is defined and attributes["nextfocus"] is not none %} nextfocus="{{ attributes["nextfocus"] | attributeValue }}"{% endif %}><p>Votre dossier a été mis à jour.</p></ft-alert>
+{% elif example == "error" %}
+<ft-alert data-demo{% if attributes["version"] is defined and attributes["version"] is not none %} version="{{ attributes["version"] | attributeValue }}"{% endif %}{% if attributes["notify"] is defined and attributes["notify"] is not none %} notify="{{ attributes["notify"] | attributeValue }}"{% endif %}{% if attributes["nextfocus"] is defined and attributes["nextfocus"] is not none %} nextfocus="{{ attributes["nextfocus"] | attributeValue }}"{% endif %}><p>Votre dossier a été mis à jour.</p></ft-alert>
+{% elif example == "Fermeture" %}
+<button id="retour" class="btn btn-secondary">Reprendre ma démarche</button><ft-alert data-demo{% if attributes["version"] is defined and attributes["version"] is not none %} version="{{ attributes["version"] | attributeValue }}"{% endif %}{% if attributes["notify"] is defined and attributes["notify"] is not none %} notify="{{ attributes["notify"] | attributeValue }}"{% endif %}{% if attributes["nextfocus"] is defined and attributes["nextfocus"] is not none %} nextfocus="{{ attributes["nextfocus"] | attributeValue }}"{% endif %}><p>Votre demande est enregistrée.</p></ft-alert>
+{% endif %}
+{% endmacro %}
+{{ render(example, attributes) }}
